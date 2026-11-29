@@ -728,8 +728,8 @@
   "ko": "Google Ads MCP 서버 + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console을 하나의 호스팅 원격 MCP로 제공하여 Claude, ChatGPT, Cursor & n8n을 연결합니다: OAuth 로그인, API 키 필요 없음, 승인 게이트가 있는 쓰기, 7일 "
  },
  "gosom/google-maps-scraper": {
-  "src": "scrape data  from Google Maps. Extracts data such as the name, address, phone number, website URL, rating,  reviews number, latitude and longitude, reviews,email and more for each place",
-  "ko": "구글 맵에서 데이터를 스크랩합니다. 이름, 주소, 전화번호, 웹사이트 URL, 평점, 리뷰 수, 위도 및 경도, 리뷰 및 이메일 등 장소별 데이터를 추출합니다."
+  "src": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
+  "ko": "비즈니스 목록을 위한 오픈 소스 Google Maps 스크래퍼입니다. 전화번호, 웹사이트, 평점 및 리뷰를 CSV 또는 JSONL로 내보냅니다. CLI, 웹 UI 또는 REST API로 로컬에서 실행하거나 내장된 MCP 서버를 통해 AI 에이전트를 연결할 수 있습니다."
  },
  "OpenCoworkAI/open-codesign": {
   "src": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
@@ -788,8 +788,8 @@
   "ko": "AutoClip｜오픈 소스 OpusClip 대안으로, 로컬 중심 AI 클리핑 및 MCP 서버를 제공하며, 구독이 필요 없습니다. 하나의 링크로 버튼 클릭 한 번으로 영상을 생성할 수 있는 오픈 소스 AI 비디오 편집 데스크탑 도구입니다."
  },
  "mjmirza/app-store-compliance": {
-  "src": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-  "ko": "일반적인 앱 스토어와 구글 플레이의 거부 사유를 피하세요. 125개의 문서화된 거부 패턴과 수정 사항, 개인정보 관리 목록 및 데이터 안전 점검, 117개의 기한(EU AI 법, DSA, COPPA, 연령 법률)과 AI 코딩 에이전트를 위한 기술이 포함된 플레이북과 사전 제출 가드를 엽니다."
+  "src": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "ko": "일반적인 App Store와 Google Play의 거부를 피하십시오. 128개의 문서화된 거부 패턴과 수정, 개인정보 보호 매니페스트 및 데이터 안전 검사를 포함한 플레이북과 제출 전 점검을 여십시오. (EU AI 법안, DSA, COPPA, 연령 법) 117개의 마감일도 추적합니다. 그리고 AI 코딩 에이전트를 위한 기술도 있습니다."
  },
  "ersinkoc/phonebox": {
   "src": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
