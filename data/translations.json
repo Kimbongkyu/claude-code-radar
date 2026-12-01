@@ -388,8 +388,8 @@
   "ko": "코딩을 위한 강력한 MCP 도구 키트로, 에이전트를 위한 IDE입니다."
  },
  "AgriciDaniel/claude-seo": {
-  "src": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-  "ko": "Claude Code를 위한 범용 SEO 기술로, 기술 SEO, E-E-A-T, 스키마, GEO/AEO, 에이전트 준비(라이팅 에이전틱 브라우징, WebMCP, llms.txt), 백링크, 지역 SEO, 전자상거래, 국제 SEO, Google API 및 PDF/Excel 보고서를 포함한 26개의 하위 기술과 19개의 하위 에이전트를 제공합니다."
+  "src": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+  "ko": "Claude Code를 위한 보편적인 SEO 기술입니다. 기술 SEO, E-E-A-T, 스키마, GEO/AEO, 에이전트 준비성(Lighthouse Agentic Browsing, WebMCP, llms.txt), 백링크, 지역 SEO, 전자상거래, 국제 SEO, Google API, PDF/HTML/Excel 보고서를 포함하는 29개의 하위 기술과 20개"
  },
  "nanocoai/nanoclaw": {
   "src": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
@@ -755,17 +755,9 @@
   "src": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "ko": "코딩 에이전트를 위한 경험 기반 블랙박스 비용 제어 시스템입니다."
  },
- "yzfly/Awesome-MCP-ZH": {
-  "src": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
-  "ko": "MCP 자원 선정, MCP 가이드, Claude MCP, MCP 서버, MCP 클라이언트입니다."
- },
  "kaankiziltug/logo-design-skill": {
   "src": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
   "ko": "Claude, Gemini CLI, Codex 및 기타 AI 에이전트를 위한 포괄적인 로고 디자인 기술로, 원칙, 프로세스, SVG 제작, 테스트 도구 및 1,400개 이상의 로고 참조 라이브러리를 포함합니다."
- },
- "alchaincyf/huashu-art-motion": {
-  "src": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-  "ko": "예술 애니메이션 기술: 35가지 예술 스타일과 9가지 해설 문법으로 코드를 사용해 그림을 움직입니다."
  },
  "erkamyaman/rust-anything": {
   "src": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
@@ -794,5 +786,13 @@
  "ersinkoc/phonebox": {
   "src": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
   "ko": "구형 안드로이드 폰을 Windows, Linux 및 macOS용 맞춤형 데스크 패널 및 터치 제어 덱으로 변환하세요. 시스템 통계, AI 코딩, 미디어 및 자동화를 위한 124개의 위젯과 30개의 템플릿이 13개 언어로 제공됩니다. USB 또는 연결된 Wi-Fi로 사용 가능합니다. 클라우드가 필요 없습니다."
+ },
+ "garrytan/gstack": {
+  "src": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+  "ko": "신뢰할 수 있는 에이전트가 작성한 코드를 배포하세요: 검토, 품질 보증, 파괴적 명령 보호 및 스스로 증거를 가지는 PR들, Claude Code 및 기타 코딩 에이전트를 위한 것입니다."
+ },
+ "atuinsh/atuin": {
+  "src": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
+  "ko": "✨ 탐색 가능하고, 재개 가능하며, 기계 간에 동기화되는 셸 기록 및 AI 에이전트 세션입니다."
  }
 }
