@@ -100,8 +100,8 @@
   "ko": "3,400개 이상의 대시보드 및 AI 에이전트를 위한 아이콘과 로고를 제공합니다."
  },
  "kajisho5/ffmpeg-skill": {
-  "src": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-  "ko": "코딩 에이전트를 위한 로컬 비디오 편집기입니다."
+  "src": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "ko": "코딩 에이전트를 위한 로컬 비디오 편집기입니다: Claude Code, Cursor 및 Codex를 위한 기계 판독 계약과 MCP 서버가 포함된 41개 FFmpeg 도구를 제공합니다. 자르기, 자막, 재구성, 볼륨, 플랫폼 내보내기 기능이 있습니다. 클라우드나 API 키는 필요 없습니다."
  },
  "Jakeschincariol/day-trader-skill": {
   "src": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
@@ -236,8 +236,8 @@
   "ko": "OmO: 프롬프트와 함께 \"mass ulw\" 키워드를 입력하세요. 이제 그래프 공학의 마스터가 되었습니다."
  },
  "cathrynlavery/diagram-design": {
-  "src": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-  "ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 편집 다이어그램 디자인입니다. 52가지 다이어그램 유형이 있으며, 독립형 HTML + SVG로 제공됩니다. 그림자 없음. Mermaid 쓸데없는 부분 없음."
+  "src": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder 및 Pi를 위한 편집 다이어그램 디자인입니다. 54가지 다이어그램 유형이 포함되어 있으며, 독립형 HTML + SVG로 구성되어 있습니다. 그림자는 없고 Mermaid 관련 내용도 없습니다."
  },
  "shanraisshan/claude-code-best-practice": {
   "src": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -576,8 +576,8 @@
   "ko": "에이전트 간의 개인 메모리입니다."
  },
  "tonhowtf/omniget": {
-  "src": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a downloader for video, music and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
-  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI가 여러분의 컴퓨터와 로그인이 된 계정을 사용할 수 있도록 하는 로컬 MCP 서버입니다. 모든 것이 여러분의 머신에 유지됩니다."
+  "src": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source downloader for video, music, torrents and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
+  "ko": "클로드 코드, Codex, Cursor 및 Gemini CLI가 본인의 컴퓨터와 로그인한 계정을 사용할 수 있도록 해주는 로컬 MCP 서버입니다: 채팅, 피드, 브라우저, 파일 및 다운로드를 지원합니다. 비디오, 음악, 토렌트 및 구입한 강좌를 위한 무료 오픈 소스 다운로더도 제공합니다. 모든 데이터는 본인의 기기에 저장됩니다. Windows."
  },
  "nexu-io/openmotion": {
   "src": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
