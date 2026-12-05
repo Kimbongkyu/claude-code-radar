@@ -1,7 +1,7 @@
 {
  "morluto/rea": {
-  "src": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-  "ko": "에이전트를 사용하여 앱 동작부터 네이티브 바이너리까지 무엇이든 다시 만들어보세요."
+  "src": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+  "ko": "모든 것을 리버스 엔지니어링하고, 모든 것을 새롭게 구상하세요. 앱의 동작부터 네이티브 바이너리까지 RE anything."
  },
  "ai-job-search-dev/ai-job-search": {
   "src": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
@@ -616,8 +616,8 @@
   "ko": "👩‍🚒 좋은 콘텐츠는 좋은 종이가 필요합니다. AI 에이전트가 PDF, PNG 및 편집 가능한 PowerPoint를 내보낼 수 있도록 하는 레이아웃 규칙과 템플릿을 제공합니다."
  },
  "Jeffallan/claude-skills": {
-  "src": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
-  "ko": "풀스택 개발자를 위한 71개의 전문화된 스킬입니다. Claude Code를 당신의 전문 프로그래밍 파트너로 변신시키세요."
+  "src": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+  "ko": "풀스택 개발자를 위한 72가지 전문 스킬. Claude Code를 당신의 전문가와 같은 프로그래머로 변환하세요."
  },
  "adongwanai/AgentGuide": {
   "src": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
@@ -731,10 +731,6 @@
   "src": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
   "ko": "🪧 Claude Code / Codex 기술 — Xiaohongshu 캐러셀 및 WeChat 21:9+1:1 커버 쌍을 생성합니다. 편집 × 스위스 비주얼 시스템, 28개의 레이아웃, 10개의 테마, 단일 파일 HTML → PNG입니다."
  },
- "deanpeters/Product-Manager-Skills": {
-  "src": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
-  "ko": "Claude Code, Cowork, Codex 및 AI 에이전트를 위한 전투 검증된 방법에 기반한 제품 관리 기술 프레임워크입니다."
- },
  "ningzimu/codex-ppt-skill": {
   "src": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
   "ko": "이미지 기반 파워포인트 프레젠테이션 생성을 위한 GPT-Image-2 PPT 생성기 기술로, Codex 및 기타 기술과 호환되는 에이전트에서 사용됩니다."
@@ -794,5 +790,9 @@
  "Ryze-AI-Adgent/marketing-engineering-skills": {
   "src": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
   "ko": "마케팅을 위한 Claude 기술: Claude Code 및 claude.ai를 위한 49개의 무료 마케팅 기술(구글 광고, 메타 광고, SEO, AI 가시성)과 함께 Ryze 구글 광고 MCP/메타 광고 MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp 입니다."
+ },
+ "ethanplusai/sellbird": {
+  "src": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+  "ko": "Sellbird(구 Harvey): 당신의 Claude 또는 ChatGPT 플랜에서 실행되는 오픈 소스 아울리치 플랫폼으로, 기업과 결정권자를 찾아 이메일을 검증하고 개인화된 콜드 이메일을 작성하여 전송하고 회신을 처리합니다."
  }
 }
