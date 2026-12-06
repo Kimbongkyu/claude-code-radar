@@ -723,10 +723,6 @@
   "src": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
   "ko": "비즈니스 목록을 위한 오픈 소스 Google Maps 스크래퍼입니다. 전화번호, 웹사이트, 평점 및 리뷰를 CSV 또는 JSONL로 내보냅니다. CLI, 웹 UI 또는 REST API로 로컬에서 실행하거나 내장된 MCP 서버를 통해 AI 에이전트를 연결할 수 있습니다."
  },
- "OpenCoworkAI/open-codesign": {
-  "src": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
-  "ko": "오픈 소스 Claude 디자인 대체품입니다. Claude Code / Codex API 키를 원클릭으로 가져올 수 있습니다. 프롬프트 → 프로토타입 / 슬라이드 / PDF. 다중 모델(Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, 로컬 우선, MIT."
- },
  "op7418/guizang-social-card-skill": {
   "src": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
   "ko": "🪧 Claude Code / Codex 기술 — Xiaohongshu 캐러셀 및 WeChat 21:9+1:1 커버 쌍을 생성합니다. 편집 × 스위스 비주얼 시스템, 28개의 레이아웃, 10개의 테마, 단일 파일 HTML → PNG입니다."
@@ -794,5 +790,9 @@
  "ethanplusai/sellbird": {
   "src": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
   "ko": "Sellbird(구 Harvey): 당신의 Claude 또는 ChatGPT 플랜에서 실행되는 오픈 소스 아울리치 플랫폼으로, 기업과 결정권자를 찾아 이메일을 검증하고 개인화된 콜드 이메일을 작성하여 전송하고 회신을 처리합니다."
+ },
+ "qybaihe/bla": {
+  "src": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+  "ko": "🛡️ BLA (bla-agents / Blind LLM Agents) — 오픈 소스 Blue Defense MCP 서버 및 CLI로서 JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors 및 Android DEX를 AI 리버스 엔지니어링 에이전트(REA)로부터 보호합니다."
  }
 }
