@@ -188,8 +188,8 @@
   "ko": "가르치는 그래프가 인상적인 그래프보다 낫습니다. 모든 코드를 탐색하고 검색하며 질문할 수 있는 인터랙티브 지식 그래프로 변환합니다. Claude Code, Codex, Cursor, Copilot, Gemini CLI 등에서 작동합니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
-  "ko": "OmniRoute는 무료 오픈소스(MIT) AI 게이트웨이로, 375개의 제공자와 1,400개 이상의 모델을 위한 하나의 OpenAI 호환 엔드포인트입니다. 스마트 라우팅, 쿼터 인식 폴백, 캐싱 및 토큰 압축 기능이 있으며, Claude Code, Codex, Cursor, Cline, Copilot와 함께 작동합니다. Diego Souza가 만들었습니다"
+  "src": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~11.7B 무료 토큰을 매달 사용합니다. 412개의 제공자가 있으며, 그 중 59개는 무료로 이용할 수 있습니다. 278개의 무료 모델이 있습니다. 하나의 OpenAI 호환 끝점이 있으며, 스마트 라우팅, 쿼터 인식 대체, 캐싱, 토큰 압축, 암호화된 키가 포함되어 있습니다. 무료 및 오픈 소스(MIT)입니다. Claude Code, Codex, Curs"
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -572,8 +572,8 @@
   "ko": "에이전트 간의 개인 메모리입니다."
  },
  "tonhowtf/omniget": {
-  "src": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source downloader for video, music, torrents and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
-  "ko": "클로드 코드, Codex, Cursor 및 Gemini CLI가 본인의 컴퓨터와 로그인한 계정을 사용할 수 있도록 해주는 로컬 MCP 서버입니다: 채팅, 피드, 브라우저, 파일 및 다운로드를 지원합니다. 비디오, 음악, 토렌트 및 구입한 강좌를 위한 무료 오픈 소스 다운로더도 제공합니다. 모든 데이터는 본인의 기기에 저장됩니다. Windows."
+  "src": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+  "ko": "원조 OmniGet입니다. YouTube, 음악 및 구매한 강의(Hotmart, Udemy, Kiwify)를 위한 무료 다운로드 프로그램이며, Claude Code, Codex 및 Cursor가 로그인한 계정을 사용할 수 있도록 하는 로컬 MCP 서버와 함께 제공됩니다. 내장된 브라우저와 파일을 제공합니다. 오픈 소스이며, Windows, macOS 및 L"
  },
  "nexu-io/openmotion": {
   "src": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
@@ -596,8 +596,8 @@
   "ko": "Claude Code의 시스템 프롬프트, 내장 도구 설명, 서브 에이전트 프롬프트 및 유틸리티 프롬프트의 모든 부분입니다."
  },
  "humanlayer/humanlayer": {
-  "src": "The best way to get AI coding agents to solve hard problems in complex codebases.",
-  "ko": "AI 코딩 에이전트가 복잡한 코드베이스에서 어려운 문제를 해결하는 가장 좋은 방법입니다."
+  "src": "multiplayer coding agent workspace",
+  "ko": "다중 사용자 코딩 에이전트 작업 공간입니다."
  },
  "Wei-Shaw/claude-relay-service": {
   "src": "CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
