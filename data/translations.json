@@ -188,8 +188,8 @@
   "ko": "가르치는 그래프가 인상적인 그래프보다 낫습니다. 모든 코드를 탐색하고 검색하며 질문할 수 있는 인터랙티브 지식 그래프로 변환합니다. Claude Code, Codex, Cursor, Copilot, Gemini CLI 등에서 작동합니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~11.7B 무료 토큰을 매달 사용합니다. 412개의 제공자가 있으며, 그 중 59개는 무료로 이용할 수 있습니다. 278개의 무료 모델이 있습니다. 하나의 OpenAI 호환 끝점이 있으며, 스마트 라우팅, 쿼터 인식 대체, 캐싱, 토큰 압축, 암호화된 키가 포함되어 있습니다. 무료 및 오픈 소스(MIT)입니다. Claude Code, Codex, Curs"
+  "src": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~매달 11.8B의 무료 토큰 제공. 423개의 제공업체, 그 중 66개는 무료로 이용 가능. 284개의 무료 모델. OpenAI 호환 엔드포인트 1개. 스마트 라우팅, 쿼타 인식 폴백, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 호환됩니다."
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -711,10 +711,6 @@
   "src": "Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
   "ko": "양자 에이전트 실행을 위해 GitHub Issues 및 Git 작업 트리를 사용하는 에이전트를 위한 프로젝트 관리 기술 시스템입니다."
  },
- "YaoApp/yao": {
-  "src": "✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.",
-  "ko": "✨ 모든 에이전트와 작업 공간을 하나의 장소에서 모든 기기에서 사용할 수 있습니다. 작업을 보드에서 추적할 수 있으며, 데스크탑, 모바일, 브라우저 또는 API에서 접근 가능합니다. 셀프 호스팅됩니다."
- },
  "irinabuht12-oss/google-ads-meta-ads-mcp": {
   "src": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
   "ko": "Google Ads MCP 서버 + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console을 하나의 호스팅 원격 MCP로 제공하여 Claude, ChatGPT, Cursor & n8n을 연결합니다: OAuth 로그인, API 키 필요 없음, 승인 게이트가 있는 쓰기, 7일 "
@@ -794,5 +790,9 @@
  "qybaihe/bla": {
   "src": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "ko": "🛡️ BLA (bla-agents / Blind LLM Agents) — 오픈 소스 Blue Defense MCP 서버 및 CLI로서 JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors 및 Android DEX를 AI 리버스 엔지니어링 에이전트(REA)로부터 보호합니다."
+ },
+ "jackwener/OpenCLI": {
+  "src": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+  "ko": "모든 웹사이트를 CLI로 만들고 AI 에이전트를 위해 Chrome에 로그인된 자동화를 실행하세요(Claude Code, Cursor, MCP). 170개 이상의 내장된 사이트 어댑터 + 일반 브라우저 원시 기능."
  }
 }
