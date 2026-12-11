@@ -791,8 +791,8 @@
   "src": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "ko": "예술 애니메이션 기술: 35종의 예술 스타일과 9종의 해설 문법으로 코드를 통해 그림을 움직이게 합니다."
  },
- "ningzimu/codex-ppt-skill": {
-  "src": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
-  "ko": "GPT-Image-2 PPT Generator는 Codex 및 기타 기술 호환 에이전트에서 이미지 기반 PowerPoint 프레젠테이션을 생성하는 기술입니다."
+ "repowise-dev/repowise": {
+  "src": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
+  "ko": "코딩 에이전트를 위한 오픈소스 인덱스입니다. 함수 뒤에 있는 호출자, 테스트, 기록, 성능 및 프로덕션 오류를 포함하여 최대 99% 더 적은 파일이 열립니다."
  }
 }
