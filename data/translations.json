@@ -416,8 +416,8 @@
   "ko": "PM 기술 마켓플레이스: 100개 이상의 에이전트 기술, 명령, 플러그인으로 발견, 전략, 실행, 출시 및 성장 전 과정을 다룹니다."
  },
  "OthmanAdi/planning-with-files": {
-  "src": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
-  "ko": "AI 코딩 에이전트 및 장기 작업을 위한 지속적인 파일 기반 계획으로, 충돌 방지 마크다운 계획 및 컨텍스트 부패에 대한 회전 재주입을 제공합니다."
+  "src": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
+  "ko": "Planning with Files (PWF)는 AI 코딩 에이전트를 위한 Markdown 계획 기술입니다. 컨텍스트 리셋 후 작업을 재개하고, 병행 작업을 분리하며, 테스트한 내용을 기록합니다. Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent 및 Pi와 함께 작동합니다."
  },
  "onlook-dev/onlook": {
   "src": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
@@ -707,10 +707,6 @@
   "src": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
   "ko": "🦸 AI 프로그래밍 초능력 · 중국어 강화판 — superpowers(250k+ ⭐) 완전 번역 + 4개의 중국산 오리지널 기술로 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 등 26개의 AI 프로그래밍 도구가 실제로 작업을 수행할 수 있게 합"
  },
- "automazeio/ccpm": {
-  "src": "Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
-  "ko": "양자 에이전트 실행을 위해 GitHub Issues 및 Git 작업 트리를 사용하는 에이전트를 위한 프로젝트 관리 기술 시스템입니다."
- },
  "irinabuht12-oss/google-ads-meta-ads-mcp": {
   "src": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
   "ko": "Google Ads MCP 서버 + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console을 하나의 호스팅 원격 MCP로 제공하여 Claude, ChatGPT, Cursor & n8n을 연결합니다: OAuth 로그인, API 키 필요 없음, 승인 게이트가 있는 쓰기, 7일 "
@@ -794,5 +790,9 @@
  "repowise-dev/repowise": {
   "src": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
   "ko": "코딩 에이전트를 위한 오픈소스 인덱스입니다. 함수 뒤에 있는 호출자, 테스트, 기록, 성능 및 프로덕션 오류를 포함하여 최대 99% 더 적은 파일이 열립니다."
+ },
+ "ningzimu/codex-ppt-skill": {
+  "src": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
+  "ko": "GPT-Image-2 PPT Generator Skill은 Codex 및 기타 기술 호환 에이전트에서 이미지 기반 PowerPoint 프레젠테이션을 생성하는 기술입니다."
  }
 }
