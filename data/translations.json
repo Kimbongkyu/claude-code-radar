@@ -119,10 +119,6 @@
   "src": "Real-time Claude Code usage monitor with predictions and warnings",
   "ko": "실시간 Claude Code 사용 모니터링 및 예측 기능 제공."
  },
- "openfilm/openfilm": {
-  "src": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-  "ko": "오픈 소스 AI 비디오 에이전트로, 모든 코딩 에이전트를 비디오 에이전트로 변환하며, 생성된 내용을 편집할 수 있는 기능을 제공합니다."
- },
  "affaan-m/ECC": {
   "src": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
   "ko": "에이전트는 성능 최적화 시스템을 활용합니다. Claude Code, Codex, Opencode, Cursor 등의 기술, 본능, 기억, 보안 및 연구 우선 개발을 제공합니다."
@@ -339,10 +335,6 @@
   "src": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
   "ko": "당신이 증류하고 싶은 다음 직원은 동료일 필요가 없습니다. 누구의 사고 방식을 증류하십시오—정신 모델, 결정 휴리스틱, 표현 DNA. 누군가가 생각하는 방식을 추출하세요."
  },
- "VoltAgent/awesome-agent-skills": {
-  "src": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-  "ko": "공식 개발 팀과 커뮤니티에서 제공하는 1000개 이상의 에이전트 기술을 선별하여 모은 컬렉션으로, Claude Code, Codex, Gemini CLI, Cursor와 호환됩니다."
- },
  "DayuanJiang/next-ai-draw-io": {
   "src": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
   "ko": "AI와 대화하여 draw.io 다이어그램을 그리거나 편집하세요. Claude Code, Cursor, Codex 및 VS Code를 위한 웹 앱, 데스크탑 앱, 및 MCP 서버가 있습니다."
@@ -516,8 +508,8 @@
   "ko": "Memori는 에이전트가 네이티브로 사용할 수 있는 메모리 인프라입니다. 에이전트 실행 및 대화를 구조화된 지속 가능한 상태로 전환하는 LLM 무관한 레이어로, 기업을 위해 구축되었으며, 여러분이 이미 운영 중인 데이터 인프라와 함께 작동하고, 교체할 필요 없이 관리되는 클로우를 통해 배포됩니다."
  },
  "xbtlin/ai-berkshire": {
-  "src": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
-  "ko": "AI 시대의 버크셔: Claude Code / Codex를 기반으로 한 가치 투자 연구 프레임워크입니다. 버핏, 멍거, 단영평, 리록 네 명의 거장 방법론과 다중 에이전트 병행 연구가 포함되어 있습니다."
+  "src": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' methodologies + multi-agent adversarial analysis.",
+  "ko": "AI 시대의 버크셔: Claude Code / Codex / WorkBuddy를 위한 가치 투자 연구 프레임워크입니다. 버핏, 멍거, 단융핑, 리루의 네 명의 대가 방법론 + 다중 에이전트 병렬 연구."
  },
  "AgriciDaniel/claude-obsidian": {
   "src": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
@@ -794,5 +786,13 @@
  "ningzimu/codex-ppt-skill": {
   "src": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
   "ko": "GPT-Image-2 PPT Generator Skill은 Codex 및 기타 기술 호환 에이전트에서 이미지 기반 PowerPoint 프레젠테이션을 생성하는 기술입니다."
+ },
+ "VoltAgent/claude-code-skills": {
+  "src": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+  "ko": "Claude Code 기술: 공식 개발 팀과 커뮤니티에서 제공하는 1000개 이상의 에이전트 기술로 구성된 큐레이션 컬렉션으로, Claude Code, Codex, Gemini CLI, Cursor 등과 호환됩니다."
+ },
+ "op7418/guizang-social-card-skill": {
+  "src": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
+  "ko": "🪧 Claude Code / Codex 기술 — Xiaohongshu 캐러셀 및 WeChat 21:9+1:1 커버 페어를 생성합니다. 편집 × 스위스 비주얼 시스템, 28개 레이아웃, 10개 테마, 단일 파일 HTML → PNG."
  }
 }
