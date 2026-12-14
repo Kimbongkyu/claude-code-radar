@@ -184,8 +184,8 @@
   "ko": "가르치는 그래프가 인상적인 그래프보다 낫습니다. 모든 코드를 탐색하고 검색하며 질문할 수 있는 인터랙티브 지식 그래프로 변환합니다. Claude Code, Codex, Cursor, Copilot, Gemini CLI 등에서 작동합니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~매달 11.8B의 무료 토큰 제공. 423개의 제공업체, 그 중 66개는 무료로 이용 가능. 284개의 무료 모델. OpenAI 호환 엔드포인트 1개. 스마트 라우팅, 쿼타 인식 폴백, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 호환됩니다."
+  "src": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~매월 11.8B의 무료 토큰. 505개의 제공자, 그 중 76개가 무료로 이용 가능. 297개의 무료 모델. 하나의 OpenAI 호환 엔드포인트. 스마트 라우팅, 쿼터 인식 폴백, 캐싱, 토큰 압축, 암호화된 키. 무료 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 함께 작동합니다."
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -723,10 +723,6 @@
   "src": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "ko": "앱을 Rust로 점진적으로 재작성하며, 매 단계마다 원본과 비교하여 확인합니다. TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell 및 Swift와 함께 작동합니다."
  },
- "kaomei/stickman-video-director": {
-  "src": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-  "ko": "AI Agent Skill (Claude Code, Codex 등): 모든 스크립트를 얼굴 없는 YouTube, Shorts 및 TikTok용 애니메이션 스틱맨 비디오로 변환합니다. 20가지 이상의 스타일과 음성 해설, 자막, SFX를 지원합니다. 무료 및 오픈 소스(MIT)."
- },
  "ScrapeCreators/social-media-research-skills": {
   "src": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
   "ko": "소셜 미디어 연구를 위한 AI 에이전트 스킬입니다. TikTok, Instagram, YouTube, Reddit, X, LinkedIn 등에서 아웃라이어 게시물, 댓글 채굴, 경쟁사 분석, 광고 라이브러리 및 트렌드를 파악합니다. ScrapeCreators에 의해 지원됩니다. Claude Code, Cursor, Codex, Gemini CLI와 함께 작"
@@ -791,8 +787,12 @@
   "src": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
   "ko": "Claude Code 기술: 공식 개발 팀과 커뮤니티에서 제공하는 1000개 이상의 에이전트 기술로 구성된 큐레이션 컬렉션으로, Claude Code, Codex, Gemini CLI, Cursor 등과 호환됩니다."
  },
- "op7418/guizang-social-card-skill": {
-  "src": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
-  "ko": "🪧 Claude Code / Codex 기술 — Xiaohongshu 캐러셀 및 WeChat 21:9+1:1 커버 페어를 생성합니다. 편집 × 스위스 비주얼 시스템, 28개 레이아웃, 10개 테마, 단일 파일 HTML → PNG."
+ "doorlessai/stickman-video-director": {
+  "src": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+  "ko": "AI Agent Skill (Claude Code, Codex 등): 모든 스크립트를 애니메이션 스틱맨 비디오로 변환하여 얼굴 없는 YouTube, Shorts 및 TikTok용으로 제작합니다. 20가지 이상의 스타일과 음성 해설, 자막 및 SFX가 포함됩니다. 무료 및 오픈 소스(MIT)."
+ },
+ "Oldcircle/geo-sleuth": {
+  "src": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
+  "ko": "사진이 촬영된 위치를 찾는 에이전트 스킬 — OpenStreetMap 기하학, 고도 스카이라인, 위성 이미지 및 거리뷰를 사용하여 작업을 보여줍니다. Claude Code, Codex, Cursor, Gemini CLI, OpenCode 및 GitHub Copilot과 함께 작동합니다."
  }
 }
