@@ -56,8 +56,8 @@
   "ko": "Claude를 어떤 게임에도 적용하세요. 거의 모든 PC 게임을 수정할 수 있는 기술과 도구를 제공합니다."
  },
  "gamedev-skills/awesome-gamedev-agent-skills": {
-  "src": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
-  "ko": "AI 코딩 에이전트와 함께 게임을 만드세요: 79개의 게임 개발 기술과 여러 게임 엔진을 지원하는 라우터."
+  "src": "Game development agent skills for Claude Code, Codex, Cursor and more. 82 skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
+  "ko": "Claude Code, Codex, Cursor 등에서 사용할 수 있는 게임 개발 에이전트 기술입니다. Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox 등 5개 이상의 엔진에서 사용할 수 있는 82개의 기술이 있으며, 프로젝트에 필요한 것을 선택하는 라우터가 있습니다. Game Loop는 거친 아이디어를 플레이"
  },
  "anbeime/skill": {
   "src": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
@@ -179,13 +179,9 @@
   "src": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
   "ko": "어떤 아이디어, 계획 또는 코드베이스를 인터랙티브한 다이어그램이나 원페이지 답변으로 변환할 수 있는 도구입니다: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 안내가 포함되어 있습니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬입니다."
  },
- "Egonex-AI/Understand-Anything": {
-  "src": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-  "ko": "가르치는 그래프가 인상적인 그래프보다 낫습니다. 모든 코드를 탐색하고 검색하며 질문할 수 있는 인터랙티브 지식 그래프로 변환합니다. Claude Code, Codex, Cursor, Copilot, Gemini CLI 등에서 작동합니다."
- },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~매월 11.8B의 무료 토큰. 505개의 제공자, 그 중 76개가 무료로 이용 가능. 297개의 무료 모델. 하나의 OpenAI 호환 엔드포인트. 스마트 라우팅, 쿼터 인식 폴백, 캐싱, 토큰 압축, 암호화된 키. 무료 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 함께 작동합니다."
+  "src": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~11.8B의 무료 토큰을 매달 제공합니다. 516개의 제공자 중 78개가 무료로 이용 가능합니다. 304개의 무료 모델이 있습니다. OpenAI 호환 엔드포인트가 하나 있습니다. 스마트 라우팅, 할당량 인식 대체, 캐싱, 토큰 압축, 암호화된 키를 지원합니다. 무료 및 오픈 소스(MIT)입니다. Claude Code, Codex, Cursor, Cline"
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -376,8 +372,8 @@
   "ko": "코딩을 위한 강력한 MCP 도구 키트로, 에이전트를 위한 IDE입니다."
  },
  "AgriciDaniel/claude-seo": {
-  "src": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-  "ko": "Claude Code를 위한 보편적인 SEO 기술입니다. 기술 SEO, E-E-A-T, 스키마, GEO/AEO, 에이전트 준비성(Lighthouse Agentic Browsing, WebMCP, llms.txt), 백링크, 지역 SEO, 전자상거래, 국제 SEO, Google API, PDF/HTML/Excel 보고서를 포함하는 29개의 하위 기술과 20개"
+  "src": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
+  "ko": "Claude Code를 위한 범용 SEO 기술입니다. 기술 SEO, E-E-A-T, 스키마, GEO/AEO, 에이전트 준비(라이프가이드 에이전틱 브라우징, WebMCP, llms.txt), 백링크, 지역 SEO, 전자상거래, 국제 SEO, Google API 및 PDF/HTML/Excel 보고서를 포함한 30개의 하위 기술과 20개의 하위 에이전트로 구성되"
  },
  "nanocoai/nanoclaw": {
   "src": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
@@ -620,8 +616,8 @@
   "ko": "자연어에서 생산 품질의 SVG+PNG 기술 다이어그램을 생성합니다. 7가지 스타일, UML 지원 및 AI/에이전트 워크플로 패턴이 포함되어 있습니다."
  },
  "simonlin1212/a-stock-data": {
-  "src": "A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 | 15层·87端点·34数据源·除iwencai外免Key | A-share data for AI agents: K-lines, ticks, reports, fund flow, news, financials, filings, options, macro, futures, events, convertibles | 15 layers·87 endpoints·34 sources",
-  "ko": "A주식 풀스택 데이터 도구 키트로: K선, 당일 거래 내역, 연구 보고서, 신호, 자금 흐름, 뉴스, 재무 정보, 공시, 분할 매수, ETF 옵션, 여론, 거시 금리, 선물 대량 거래(대상: 대상소 하루 K선), 이벤트 기반, 전환사채 | 15층, 87개 엔드포인트, 34개 데이터 소스, iwencai 제외하고 키 필요 없음 | AI 에이전트를 위한 A주식"
+  "src": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro, futures, funds | 16 layers·106 endpoints·37 sources",
+  "ko": "A주식 전방위 데이터 도구 키트: 시세 K선(북경증권거래소 포함)·전체 시장 스냅샷·거래 내역·연구 보고서·신호·자금 흐름·뉴스·재무·공시·투자·옵션·여론·거시 경제(CPI/GDP/M2)·선물 대량·사건 기반·전환 채권·공모 펀드 | 16개 레이어·106개 엔드포인트·37개 데이터 소스·iwencai 제외 무료 키 | AI 에이전트를 위한 A주식 데이터: "
  },
  "getagentseal/codeburn": {
   "src": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
@@ -779,10 +775,6 @@
   "src": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
   "ko": "코딩 에이전트를 위한 오픈소스 인덱스입니다. 함수 뒤에 있는 호출자, 테스트, 기록, 성능 및 프로덕션 오류를 포함하여 최대 99% 더 적은 파일이 열립니다."
  },
- "ningzimu/codex-ppt-skill": {
-  "src": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
-  "ko": "GPT-Image-2 PPT Generator Skill은 Codex 및 기타 기술 호환 에이전트에서 이미지 기반 PowerPoint 프레젠테이션을 생성하는 기술입니다."
- },
  "VoltAgent/claude-code-skills": {
   "src": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
   "ko": "Claude Code 기술: 공식 개발 팀과 커뮤니티에서 제공하는 1000개 이상의 에이전트 기술로 구성된 큐레이션 컬렉션으로, Claude Code, Codex, Gemini CLI, Cursor 등과 호환됩니다."
@@ -794,5 +786,13 @@
  "Oldcircle/geo-sleuth": {
   "src": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
   "ko": "사진이 촬영된 위치를 찾는 에이전트 스킬 — OpenStreetMap 기하학, 고도 스카이라인, 위성 이미지 및 거리뷰를 사용하여 작업을 보여줍니다. Claude Code, Codex, Cursor, Gemini CLI, OpenCode 및 GitHub Copilot과 함께 작동합니다."
+ },
+ "KnowifyLab/Understand-Anything": {
+  "src": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+  "ko": "감동적인 그래프가 아니라 가르치는 그래프를 제공합니다. 어떤 코드든 탐색하고 검색하며 질문할 수 있는 인터랙티브 지식 그래프로 변환합니다. Claude Code, Codex, Cursor, Copilot, Gemini CLI 등과 함께 작업합니다."
+ },
+ "openfilm/openfilm": {
+  "src": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+  "ko": "오픈 소스 AI 비디오 에이전트: 모든 코딩 에이전트를 비디오 에이전트로 변환하며, 생성된 내용을 편집할 수 있는 편집기를 제공합니다."
  }
 }
