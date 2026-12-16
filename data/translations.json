@@ -56,8 +56,8 @@
   "ko": "Claude를 어떤 게임에도 적용하세요. 거의 모든 PC 게임을 수정할 수 있는 기술과 도구를 제공합니다."
  },
  "gamedev-skills/awesome-gamedev-agent-skills": {
-  "src": "Game development agent skills for Claude Code, Codex, Cursor and more. 82 skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
-  "ko": "Claude Code, Codex, Cursor 등에서 사용할 수 있는 게임 개발 에이전트 기술입니다. Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox 등 5개 이상의 엔진에서 사용할 수 있는 82개의 기술이 있으며, 프로젝트에 필요한 것을 선택하는 라우터가 있습니다. Game Loop는 거친 아이디어를 플레이"
+  "src": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
+  "ko": "Claude Code, Codex, Cursor 등에서 사용할 수 있는 게임 개발 에이전트 기술입니다. Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox 및 5개 이상의 엔진을 위한 82개의 게임 개발 기술이 있으며, 프로젝트에 필요한 기술을 선택하는 라우터가 있습니다. Game Loop는 간단한 아이디어를 플레"
  },
  "anbeime/skill": {
   "src": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
@@ -192,8 +192,8 @@
   "ko": "일반 개발 명령어에서 LLM 토큰 소비를 60-90% 줄이는 CLI 프록시입니다. 단일 Rust 바이너리, 종속성 없음."
  },
  "career-ops-hq/career-ops": {
-  "src": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-  "ko": "오픈 소스 AI 구직 에이전트 및 일자리 탐색기: 구직 게시판을 스캔하고, CV에 대한 각 작업을 1-5점으로 평가한 후 지원할 때 ATS 친화적인 이력서 및 커버 레터를 맞춤설정합니다. 지원 준비 및 지원 추적기도 제공됩니다. 각 지원서를 작성하는 데 도움을 주며, 제출 버튼만 누르면 됩니다. Codex 및 OpenCod에서 로컬로 실행됩니다."
+  "src": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+  "ko": "채용 중인 회사의 수백만 개 일자리 공고가 담긴 오픈소스 AI 구직 에이전트입니다. CV에 따라 각 일자리를 1-5점으로 평가하며, ATS 친화적인 이력서와 자기소개서를 작성하고 인터뷰를 준비하며 지원서를 추적합니다. 제출 버튼을 클릭하면 로컬에서 실행됩니다."
  },
  "ruvnet/ruflo": {
   "src": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
@@ -536,8 +536,8 @@
   "ko": "문서 웹사이트, GitHub 저장소 및 PDF를 자동 충돌 감지 기능으로 Claude AI 기술로 변환합니다."
  },
  "elementalsouls/Claude-BugHunter": {
-  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-  "ko": "버그 검색 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들로, 85가지 스킬, 16가지 슬래시 명령어, 24개 핵심 취약성 클래스에 걸쳐 선별된 681개의 보고서 패턴이 포함되어 있으며, 기업 아이덴티티 및 인프라 공격 매트릭스도 포함되어 있습니다."
+  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "ko": "버그 사냥과 외부 레드팀 작업을 위한 Claude Code 기술 번들입니다. 87개의 기술, 17개의 슬래시 명령, 24개의 핵심 취약점 클래스에서 선별된 681개의 보고서 패턴이 포함되어 있으며, 기업 아이덴티티와 인프라 공격 매트릭스도 포함됩니다."
  },
  "OrchestratorInc/agent-orchestrator": {
   "src": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
