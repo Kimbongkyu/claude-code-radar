@@ -280,8 +280,8 @@
   "ko": "코딩 에이전트가 있는 런타임입니다."
  },
  "sickn33/agentic-awesome-skills": {
-  "src": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,000개 이상의 재사용 가능한 AI 에이전트 기술입니다. AAS Core는 로컬 카탈로그 발견, 에이전트 소유의 선택 및 계획 미리보기를 추가합니다. CLI, MCP 및 플러그인."
+  "src": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,823개 이상의 재사용 가능한 AI 에이전트 기술입니다. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인."
  },
  "DeusData/codebase-memory-mcp": {
   "src": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
