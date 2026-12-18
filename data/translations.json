@@ -604,8 +604,8 @@
   "ko": "👩‍🚒 좋은 콘텐츠는 좋은 종이가 필요합니다. AI 에이전트가 PDF, PNG 및 편집 가능한 PowerPoint를 내보낼 수 있도록 하는 레이아웃 규칙과 템플릿을 제공합니다."
  },
  "Jeffallan/claude-skills": {
-  "src": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
-  "ko": "풀스택 개발자를 위한 72가지 전문 스킬. Claude Code를 당신의 전문가와 같은 프로그래머로 변환하세요."
+  "src": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+  "ko": "풀스택 개발자를 위한 71가지 전문 기술. Claude Code를 당신의 전문가 프로그래머로 변환합니다."
  },
  "adongwanai/AgentGuide": {
   "src": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
@@ -771,10 +771,6 @@
   "src": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "ko": "예술 애니메이션 기술: 35종의 예술 스타일과 9종의 해설 문법으로 코드를 통해 그림을 움직이게 합니다."
  },
- "repowise-dev/repowise": {
-  "src": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
-  "ko": "코딩 에이전트를 위한 오픈소스 인덱스입니다. 함수 뒤에 있는 호출자, 테스트, 기록, 성능 및 프로덕션 오류를 포함하여 최대 99% 더 적은 파일이 열립니다."
- },
  "VoltAgent/claude-code-skills": {
   "src": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
   "ko": "Claude Code 기술: 공식 개발 팀과 커뮤니티에서 제공하는 1000개 이상의 에이전트 기술로 구성된 큐레이션 컬렉션으로, Claude Code, Codex, Gemini CLI, Cursor 등과 호환됩니다."
@@ -794,5 +790,9 @@
  "openfilm/openfilm": {
   "src": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
   "ko": "오픈 소스 AI 비디오 에이전트: 모든 코딩 에이전트를 비디오 에이전트로 변환하며, 생성된 내용을 편집할 수 있는 편집기를 제공합니다."
+ },
+ "dickwu/apple-design-skill": {
+  "src": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+  "ko": "Apple HIG를 기반으로 한 크로스 플랫폼 UI/UX 디자인 리뷰어. Flutter, Tauri, Electron, React Native와 함께 작업합니다. Claude Code, Cursor, Codex와 호환됩니다."
  }
 }

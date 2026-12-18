@@ -120,26 +120,22 @@
   "generated_at": "2026-12-15"
  },
  "farion1231/cc-switch": {
-  "readme_hash": "f1941bed8dbb542a12d783e693fd594a89cea210",
+  "readme_hash": "72b288b56e5b8393d979fe08e69a5fdaff685269",
   "summary": {
-   "one_liner": "클로드 코드 및 AI 모델 관리의 올인원 데스크탑 도구",
+   "one_liner": "AI 도구를 통합 관리하는 크로스 플랫폼 데스크탑 앱",
    "features": [
-    "다양한 AI API 제공자 간 전환을 원클릭으로 지원합니다.",
-    "JSON/TOML/YAML 구성 파일 수동 편집 없이 관리할 수 있습니다.",
-    "MCP, 스킬 및 프롬프트를 한 곳에서 관리할 수 있습니다.",
-    "모든 플랫폼(Windos, macOS, Linux)에서 사용 가능합니다."
+    "한 번의 클릭으로 다양한 API 제공자를 전환할 수 있습니다.",
+    "MCP, 기술 및 프롬프트를 편리하게 관리할 수 있습니다.",
+    "JSON, TOML, YAML 파일을 수동으로 수정할 필요가 없습니다."
    ],
-   "audience": "AI 개발자와 기술을 사용하는 모든 사람에게 유용합니다.",
+   "audience": "AI 도구를 효율적으로 관리하고 싶은 개발자에게 유용합니다.",
    "install": [],
    "example": "",
-   "cautions": [
-    "데스크탑 애플리케이션이므로 운영 체제 호환성 확인 필요",
-    "아이디 또는 비밀번호 필수"
-   ]
+   "cautions": []
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-18"
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
   "readme_hash": "90b951dff7f764a26ddaaffca6396a1f84df5a31",
@@ -268,33 +264,32 @@
   "generated_at": "2026-12-01"
  },
  "Leonxlnx/taste-skill": {
-  "readme_hash": "8446c2be23add618df4667aa69564c48e779a25c",
+  "readme_hash": "2d1d8d8858ff40f2ff527c2de4582672e164f7e9",
   "summary": {
-   "one_liner": "전문 기업 웹사이트를 구축하는 에이전트 스킬입니다.",
+   "one_liner": "코딩 에이전트를 위한 사이트 디자인 및 구축 도구",
    "features": [
-    "웹사이트 마크업 작성, 고객 비즈니스 분류, 화면별 페이지 계획",
-    "고유한 디자인 시스템을 가지며, 한 화면에 한 섹션 구성",
-    "실제 제품 UI와 사진을 사용하여 신뢰성 있는 페이지 제공",
-    "실시간 웹 브라우저에서 최종 검사 및 규칙 준수 확인",
-    "기술, 게임 및 소프트웨어 페이지에만 특정 효과 적용"
+    "에이전트가 웹사이트, 포트폴리오 및 대시보드를 디자인 할 수 있도록 지원",
+    "간단한 브리핑과 자산으로 레이아웃 선택 및 텍스트 작성",
+    "결과를 브라우저에서 확인할 수 있는 기능 제공",
+    "다양한 설치 방법 및 컴팩트 패키지 제공"
    ],
-   "audience": "웹사이트 디자인 및 제작을 원하는 개발자와 디자이너에게 유용함.",
+   "audience": "웹사이트 디자인 및 구축을 원하는 개발자에게 유용함",
    "install": [
     {
-     "label": "npx를 이용한 설치",
-     "command": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
+     "label": "npx를 통한 설치",
+     "command": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend"
     }
    ],
-   "example": "에이전트에게 웹사이트 구축 요청으로 사용.",
+   "example": "프라이데이 탁구 모임을 위한 웹사이트를 쉽게 구축할 수 있음.",
    "cautions": [
-    "Node 22+ 필요, Chrome, Edge 또는 Chromium 설치 필수",
-    "네트워크 접근이 필요하며, 추가 사진이나 아이콘 다운로드 시 사용",
-    "ffmpeg 선택 사항, WebP 출력 및 사진 크롭용"
+    "Node 22+ 및 Chrome, Edge 또는 Chromium이 필요함",
+    "민감한 정보를 포함한 페이지는 개인적으로 보관하여야 함",
+    "설치 후, 해당 에이전트를 새로 시작해야 함"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-11-27"
+  "generated_at": "2026-12-18"
  },
  "addyosmani/agent-skills": {
   "readme_hash": "a81b1536c510bbf7ff56d15359249fa2e8254928",
@@ -464,31 +459,32 @@
   "generated_at": "2026-12-14"
  },
  "cheaper-inference/OmniRoute": {
-  "readme_hash": "c21517217dfa2f8a00fa91f0805ca00de88210a0",
+  "readme_hash": "2880ee472484e54b77beb2039385be4ff626d137",
   "summary": {
-   "one_liner": "무료 AI 게이트웨이로 다양한 AI 제공자를 통합합니다.",
+   "one_liner": "AI 제공자를 위한 무료 게이트웨이, OmniRoute",
    "features": [
-    "516개의 AI 제공자와 304개의 무료 모델을 지원합니다.",
-    "자동 포워딩 기능으로 요청한 제한에 도달한 경우 다른 제공자로 전환합니다.",
-    "토큰 압축 기능으로 보다 효율적인 사용이 가능합니다.",
-    "무료이며 오픈 소스(MIT 라이센스)입니다."
+    "단일 API로 540개 AI 제공자와 통합하여 사용",
+    "쿼터 인식을 통한 스마트 라우팅 기능 제공",
+    "프리미엄 모델과 무료 모델 혼합 사용 가능",
+    "프롭트 압축으로 쿼터 소모 감소",
+    "무료 및 오픈 소스(MIT 라이선스)"
    ],
-   "audience": "AI 도구를 손쉽게 사용하고자 하는 개발자 및 사용자에게 유용합니다.",
+   "audience": "다양한 AI 제공자의 무료 API를 통합해 사용하고 싶은 개발자에게 유용합니다.",
    "install": [
     {
-     "label": "npm으로 설치",
+     "label": "npm을 이용한 설치",
      "command": "npm install -g omniroute"
     }
    ],
-   "example": "API 키를 생성한 후, curl 명령으로 AI 모델을 호출하여 결과를 받을 수 있습니다.",
+   "example": "API 키를 생성한 후, OmniRoute를 통해 AI 모델에 간단히 접근 가능합니다.",
    "cautions": [
-    "사용하려는 제공자의 계정을 연결해야 합니다.",
-    "제공자에 따라 제한이나 조건이 다를 수 있습니다."
+    "사용하려는 제공자의 계정을 반드시 연결해야 함",
+    "일부 제공자는 자동 라우팅에서 제외될 수 있음"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "heygen-com/hyperframes": {
   "readme_hash": "a59ac24061f66144e615c9f136e74efaca07b251",
@@ -726,26 +722,25 @@
   "generated_at": "2026-11-24"
  },
  "asgeirtj/system_prompts_leaks": {
-  "readme_hash": "9e23cb39c7655964f62e5549e6041a5c223d58ed",
+  "readme_hash": "67b94edad4f6370d25dac2535fc14c59895467f9",
   "summary": {
-   "one_liner": "AI 챗봇의 숨겨진 시스템 프롬프트를 수집한 자료입니다.",
+   "one_liner": "AI 챗봇의 시스템 프롬프트를 한곳에 모은 자료.",
    "features": [
-    "다양한 AI 챗봇의 시스템 프롬프트를 제공합니다.",
-    "오픈AI, 안트로픽, 구글 등 여러 모델을 포함합니다.",
-    "최신 프롬프트를 매일 업데이트합니다.",
-    "전문가와 학계에서도 활용되는 자료입니다."
+    "30개 이상의 챗봇 시스템 프롬프트 제공.",
+    "최신 업데이트는 매일 이루어짐.",
+    "다양한 연구와 기사에 인용되어 신뢰성 확보.",
+    "AI 챗봇의 원활한 작동을 위한 지침 제공."
    ],
-   "audience": "AI 연구자 및 개발자에게 유용합니다.",
+   "audience": "AI 개발자와 연구원에게 유용함.",
    "install": [],
    "example": "",
    "cautions": [
-    "라이센스 및 저작권에 주의해야 합니다.",
-    "정보의 정확성을 직접 검증해야 합니다."
+    "데이터와 프롬프트의 출처 및 라이선스를 확인해야 함."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "blader/humanizer": {
   "readme_hash": "2c6d16ad159c124add09d11de13d5857fc122368",
@@ -962,77 +957,59 @@
   "generated_at": "2026-12-09"
  },
  "coreyhaines31/marketingskills": {
-  "readme_hash": "bc286133efd44ad3b8fb5efe12bf0c29d5a9e874",
+  "readme_hash": "5511aa3431ae823240ae119e96efc970b3ebf63f",
   "summary": {
-   "one_liner": "AI 에이전트를 위한 마케팅 기술 모음",
+   "one_liner": "AI 마케팅 작업을 위한 에이전트 스킬 모음",
    "features": [
-    "AI 코딩 에이전트와 함께 작동하여 최적화를 돕는 기능",
-    "콘텐츠 작성, SEO, 분석 및 성장 공학을 위한 기술 제공",
-    "다양한 에이전트와 호환 가능, 통합 유연성 제공",
-    "클라우드 코드, 오픈AI 코덱스 등과 연결 가능"
+    "변환 최적화 및 카피라이팅을 지원하는 스킬 제공",
+    "SEO 및 분석 관련 기능 포함",
+    "AI 코딩 에이전트와 호환됨",
+    "CLI 및 다양한 설치 옵션 지원"
    ],
-   "audience": "기술 마케팅 전문가 및 창업자에게 유용함.",
+   "audience": "기술적 마케팅 담당자 및 창업자에게 유용함.",
    "install": [
     {
-     "label": "CLI 설치 (추천)",
-     "command": "npx skills add coreyhaines31/marketingskills --all"
-    },
-    {
-     "label": "Claude Code 플러그인",
-     "command": "/plugin marketplace add coreyhaines31/marketingskills"
-    },
-    {
-     "label": "OpenAI Codex 플러그인",
-     "command": "codex plugin marketplace add coreyhaines31/marketingskills"
-    },
-    {
-     "label": "Clone 및 복사",
-     "command": "git clone https://github.com/coreyhaines31/marketingskills.git\ncp -r marketingskills/skills/* .agents/skills/"
-    },
-    {
-     "label": "Git 서브모듈",
-     "command": "git submodule add https://github.com/coreyhaines31/marketingskills.git .agents/marketingskills"
+     "label": "CLI Install (Recommended)",
+     "command": "# Install all skills\nnpx skills add coreyhaines31/marketingskills --all"
     }
    ],
-   "example": "CLI를 사용하여 기술을 설치하거나, 클라우드 코드를 통해 플러그인을 추가할 수 있음.",
+   "example": "",
    "cautions": [
-    "설치 시 필요한 권한 확인",
-    "의존성 문제로 다양한 에이전트와의 호환성 고려",
-    "MIT 라이선스에 따라 사용"
+    "MIT 라이선스 하에 무료 제공"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-18"
  },
  "Gathin23/cleanyourtv": {
-  "readme_hash": "cd90c24f2480458eaaa52d77829484adb7df6e3a",
+  "readme_hash": "e6cd88dfc4d23711eba9aedc75ed07bd8fab3fbb",
   "summary": {
-   "one_liner": "Android TV 또는 Google TV의 광고를 제거하고 청결한 홈 화면 제공",
+   "one_liner": "안드로이드 TV의 광고와 불필요한 앱들을 제거하는 도구입니다.",
    "features": [
-    "Wi-Fi를 통해 Android TV 또는 Google TV의 bloatware 제거",
-    "Apple TV 스타일의 깔끔한 런처 설치",
-    "USB 디버깅을 통해 연결, 루트 권한 불필요",
-    "원클릭으로 원래 상태로 복원 가능",
-    "커스터마이즈 가능한 테마와 모듈 카드 지원"
+    "광고와 불필요한 앱을 Wi-Fi를 통해 제거합니다.",
+    "Apple TV 스타일의 깔끔한 홈 화면을 제공합니다.",
+    "루팅 또는 케이블 없이 사용할 수 있습니다.",
+    "패키지 및 설정 백업 기능을 제공합니다.",
+    "원클릭으로 복구할 수 있는 스크립트를 제공합니다."
    ],
-   "audience": "광고로 지저분한 TV 환경을 개선하고 싶은 사용자에게 유용함",
+   "audience": "안드로이드 TV 또는 구글 TV를 사용하는 사용자에게 유용합니다.",
    "install": [
     {
-     "label": "Quick start",
+     "label": "설치",
      "command": "git clone https://github.com/Gathin23/cleanyourtv"
     }
    ],
-   "example": "TV에서 필요한 설정을 활성화한 후 코딩 도우미와 함께 명령을 실행하면 됩니다.",
+   "example": "tv.py를 사용하여 TV의 ADB에 접근하여 작업을 수행할 수 있습니다.",
    "cautions": [
-    "USB 디버깅을 활성화해야 함",
-    "Python 3, JDK 17~22 및 Android SDK 플랫폼 34 필요",
-    "ADB를 통해 연결해야 하며, 일부 TV 모델에서는 지원되지 않을 수 있음"
+    "USB 디버깅이 활성화되어 있어야 합니다.",
+    "macOS에서는 JDK와 Android SDK 플랫폼이 필요합니다.",
+    "해당 도구는 루팅을 하지 않아도 작동하지만 특정 모델에서는 기능이 제한될 수 있습니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-18"
  },
  "router-for-me/CLIProxyAPI": {
   "readme_hash": "581d3e5773cd853bccb7021259849e5715a5cb89",
@@ -1058,32 +1035,31 @@
   "generated_at": "2026-12-16"
  },
  "emilkowalski/skills": {
-  "readme_hash": "037e3f73605da78b724ac42eb6e5807c84427496",
+  "readme_hash": "490b7a123c5a33c0721e7323393c75627f97b448",
   "summary": {
-   "one_liner": "디자이너와 엔지니어를 위한 UI 개선 스킬 모음.",
+   "one_liner": "디자이너와 엔지니어를 위한 사용자 인터페이스 개선 도구",
    "features": [
-    "애니메이션을 처음부터 끝까지 설정하는 기능.",
-    "UI에서 애니메이션이 필요할 곳을 찾아주는 기능.",
-    "애니메이션 성능 문제를 수정하는 기능.",
-    "디자인 원칙을 기반으로 한 피드백 제공 기능.",
-    "여러 UI 버전을 작성하고 비교하는 기능."
+    "애니메이션의 적절한 선택을 지원하는 기술",
+    "UI에서 애니메이션 기회를 찾는 기능",
+    "애니메이션 성능을 개선하는 도구",
+    "디자인 및 인터페이스 연구를 지원",
+    "UI 라이브러리를 선택하는 도구"
    ],
-   "audience": "디자인과 엔지니어링 분야의 전문가와 학습자를 위한 도구.",
+   "audience": "디자인 및 개발 분야의 전문가들에게 유용합니다.",
    "install": [
     {
      "label": "npx 설치",
      "command": "npx skills@latest add emilkowalski/skills"
     }
    ],
-   "example": "플러그인을 설치하고 여러 UI 개선 스킬을 사용할 수 있습니다.",
+   "example": "",
    "cautions": [
-    "의존성: Claude Code 플러그인으로 설치 가능.",
-    "각 스킬은 특정 사용 상황을 기반으로 하므로 필요에 맞게 사용해야 함."
+    "플러그인 이름공간을 사용하므로 호출 시 주의 필요"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-09"
+  "generated_at": "2026-12-18"
  },
  "hesreallyhim/awesome-claude-code": {
   "readme_hash": "74629c79527c5e0014ba46f9ba1def324098c775",
@@ -1131,31 +1107,30 @@
   "generated_at": "2026-11-21"
  },
  "Imbad0202/academic-research-skills": {
-  "readme_hash": "0d821add8d85cb4f91fe8f4ba2def37e62761e3e",
+  "readme_hash": "27ee9a5ab7967168365b592b595441b450f2687d",
   "summary": {
-   "one_liner": "Claude 코드를 위한 학술 연구 기술 제공 도구",
+   "one_liner": "학술 연구를 위한 포괄적인 Claude Code 스킬 모음.",
    "features": [
-    "사전 정의된 질문을 통해 논문 구조를 계획하는 기능",
-    "다양한 검토자가 수행하는 다중 관점 피어 리뷰 지원",
-    "AI의 도움으로 학술 글쓰기 품질을 높이는 도구 제공"
+    "13-Agent 팀과 소크라틱 대화로 심층 연구 지원.",
+    "12-Agent로 구성된 논문 작성 및 스타일 조정 기능.",
+    "7-Agent를 통한 다각적 피어 리뷰 제공."
    ],
-   "audience": "학술 연구를 수행하는 모든 연구자에게 유용함.",
+   "audience": "학술 연구와 논문 작성을 하는 모든 연구자에게 유용함.",
    "install": [
     {
      "label": "Plugin install (v3.7.0+)",
      "command": "/plugin marketplace add Imbad0202/academic-research-skills\n/plugin install academic-research-skills"
     }
    ],
-   "example": "실행 후 '/ars-plan' 명령어로 작업 중인 논문의 구조를 설명할 수 있습니다.",
+   "example": "/ars-plan 명령어로 논문의 구조를 설명하며 Socratic 대화를 시작할 수 있음.",
    "cautions": [
-    "Claude Code의 최신 버전이 필요하며, API 키 설정 필요",
-    "PDF 출력 시 CJK 글꼴 필요",
-    "인증된 라이센스(CC BY-NC 4.0) 따라 사용해야 함"
+    "최신 Claude Code 필요, ANTHROPIC_API_KEY 설정해야 함.",
+    "Pandoc 및 tectonic는 선택적이며 PDF 출력에 필요함."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "obsidianmd/obsidian-skills": {
   "readme_hash": "ebd0835f88ec8ea4539a7755bfea64a6c5b86060",
@@ -1227,32 +1202,33 @@
   "generated_at": "2026-11-21"
  },
  "sickn33/agentic-awesome-skills": {
-  "readme_hash": "d2a9ba600d8d8df056b79a215feec20b73a5d6b0",
+  "readme_hash": "f9d2d2ebe962b9548056aafaa51032342d5d8b30",
   "summary": {
-   "one_liner": "AI 코딩 에이전트를 위한 3,823개 설치 가능한 기술 라이브러리.",
+   "one_liner": "3,823개 이상의 재사용 가능한 AI 에이전트 스킬 라이브러리입니다.",
    "features": [
-    "AI 코딩 에이전트를 위한 3,823개 기술 제공.",
-    "에이전트의 선택 및 계획 미리보기 기능 제공.",
-    "로컬 카탈로그 검색 및 비교 가능.",
-    "개별 기술을 설치하고 핀 고정할 수 있는 기능.",
-    "다양한 AI 툴과의 호환성 제공."
+    "스킬을 설치하여 AI 코딩 에이전트를 강화할 수 있습니다.",
+    "AAS Core를 통해 스킬 검색 및 비교가 가능합니다.",
+    "개별 스킬의 설치 및 미리보기가 가능합니다.",
+    "로컬에서 AAS Core를 실행하여 스킬을 관리할 수 있습니다.",
+    "다양한 도구와 호환되어 유연성이 높습니다."
    ],
-   "audience": "AI 코딩 에이전트 개발자와 해당 기술을 활용하는 사용자에게 유용합니다.",
+   "audience": "AI 코딩 에이전트와 관련된 다양한 작업을 수행하는 개발자에게 유용합니다.",
    "install": [
     {
-     "label": "GitHub CLI를 통한 설치",
-     "command": "gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.5.0\ngh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.5.0"
+     "label": "GitHub CLI 설치",
+     "command": "gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.6.0\ngh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.6.0"
     }
    ],
-   "example": "특정 기술을 사용하고 싶다면 GitHub CLI를 통해 직접 설치하세요.",
+   "example": "특정 스킬을 설치하기 위해 GitHub CLI 명령을 사용합니다.",
    "cautions": [
-    "MIT 라이선스와 CC BY 4.0 라이선스 적용.",
-    "실험적 기능은 항상 신중히 사용해야 함."
+    "스킬 설치를 위해 GitHub CLI의 적절한 버전이 필요합니다.",
+    "모든 스킬의 구조적 및 정체성 유효성이 보장되지 않습니다.",
+    "라이센스는 원본 코드에 대해 MIT이며, 가져온 스킬에 대해 다른 제3자 약관이 적용됩니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-17"
+  "generated_at": "2026-12-18"
  },
  "DeusData/codebase-memory-mcp": {
   "readme_hash": "c7b1600c72172295d307bae444e6710670f280cb",
@@ -1312,17 +1288,17 @@
   "generated_at": "2026-12-02"
  },
  "zhayujie/CowAgent": {
-  "readme_hash": "0db6c63e09df7f3ae1efc5e096e4fa800f0835a1",
+  "readme_hash": "7a7ed9730dedd31a6a8e7fbbf8ea01a794ace635",
   "summary": {
-   "one_liner": "개인 AI 어시스턴트 및 에이전트 허브",
+   "one_liner": "개인 AI 비서 및 에이전트 플랫폼",
    "features": [
-    "복잡한 작업을 계획 및 실행하는 능력",
-    "다양한 모델과 채널 지원으로 다중 에이전트 구성 가능",
-    "자동 메모리 생성 및 지식 기반 관리",
-    "자연어로 새로운 기술 설치 및 커스터마이징 가능",
-    "모바일 앱과 클라우드 서비스 제공"
+    "복잡한 작업을 분해하고 목표 달성을 위해 도구를 반복적으로 사용합니다.",
+    "각기 다른 역할을 가진 다수의 에이전트를 만들어 공동 작업 할 수 있습니다.",
+    "삼층 구조의 메모리 아키텍처로 자동으로 메모리를 정제합니다.",
+    "Markdown 위키로 구조화된 지식을 자동으로 정리합니다.",
+    "자기 진화를 통해 대화 기록에서 스스로 학습하고 개선합니다."
    ],
-   "audience": "AI 어시스턴트를 원하는 개인 및 기업에 유용함.",
+   "audience": "AI 비서와 협업 에이전트를 필요로 하는 모든 사용자에게 유용합니다.",
    "install": [
     {
      "label": "Linux / macOS",
@@ -1337,16 +1313,15 @@
      "command": "curl -O https://cdn.link-ai.tech/code/cow/docker-compose.yml\ndocker compose up -d"
     }
    ],
-   "example": "시작 후 웹 콘솔에 접근하여 에이전트와 대화 가능.",
+   "example": "웹 콘솔에 접속하여 에이전트와 대화하고 모델을 설정합니다.",
    "cautions": [
-    "MIT 라이선스 아래로 배포됨.",
-    "의존성 및 설치 방법에 주의 필요.",
-    "서버에 배포 시 포트 9899 개방 필수."
+    "서버에서 배포할 경우 방화벽 포트를 열어야 합니다.",
+    "주의 깊게 보안을 설정하고 방문객 관리 기능을 사용해야 합니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "anthropics/claude-plugins-official": {
   "readme_hash": "88737a6e5b5c4a6b58c4efb9f60fc25af8e4cd61",
@@ -1514,34 +1489,33 @@
   "generated_at": "2026-11-21"
  },
  "Yeachan-Heo/oh-my-claudecode": {
-  "readme_hash": "eb440931d064654b9a3a1ecbfd89e5bd04f34587",
+  "readme_hash": "4b1836e372768bf84a8698b47735d2f473975d30",
   "summary": {
-   "one_liner": "Claude Code를 위한 다중 에이전트 오케스트레이션 도구.",
+   "one_liner": "Claude Code를 위한 팀 중심의 다중 에이전트 오케스트레이션.",
    "features": [
-    "제로 설정: 즉시 사용 가능하고 지능형 기본값 제공.",
-    "팀 중심 오케스트레이션: 여러 에이전트를 통한 협업 작업.",
-    "자연어 인터페이스: 원하는 작업을 설명하기만 하면 됨.",
-    "자동 병렬화: 복잡한 작업을 전문 에이전트에 분산.",
-    "비용 최적화: 30-50%의 토큰节약을 위한 스마트 모델 라우팅."
+    "제로 설정으로 즉시 사용 가능하며 스마트한 기본값 제공.",
+    "팀 중심 오케스트레이션으로 여러 에이전트를 공유 작업에 활용.",
+    "자연어 인터페이스로 명령을 외울 필요 없으며 원하는 것을 설명하면 됨.",
+    "복잡한 작업을 전문 에이전트 간에 자동으로 분산 실행.",
+    "작업이 완료될 때까지 지속적으로 실행."
    ],
-   "audience": "Claude Code로 작업하는 개발자에게 유용함.",
+   "audience": "Claude Code 사용자를 비롯한 멀티 에이전트 시스템을 필요로 하는 모든 개발자에게 유용함.",
    "install": [
     {
-     "label": "npm 설치",
+     "label": "npm CLI 설치",
      "command": "npm i -g oh-my-claude-sisyphus@latest"
     }
    ],
-   "example": "예시: /autopilot '작업 관리 API 구축'",
+   "example": "자동으로 API를 구축하기 위해 '/autopilot \"build a REST API for managing tasks\"'를 사용할 수 있습니다.",
    "cautions": [
-    "Claude Code CLI, Claude Max/Pro 구독 또는 Anthropic API 키 필요.",
-    "Node.js 20, 22, 23, 24, 25, 또는 26 버전 필요.",
-    "`jq` 필요.",
-    "`git` 저장소 내에서 실행해야 함."
+    "Claude Max/Pro 구독 또는 Anthropic API 키 필요.",
+    "Node.js 20, 22, 23, 24, 25, 또는 26 버전이 필요.",
+    "git 환경에서 실행해야 하며, 아닌 경우 상태 설정이 건너뛰어질 수 있음."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "Donchitos/Claude-Code-Game-Studios": {
   "readme_hash": "978cc2c3a8d84cdedd548421b7a98f7d0553d165",
@@ -1740,27 +1714,28 @@
   "generated_at": "2026-11-21"
  },
  "mksglu/context-mode": {
-  "readme_hash": "66d45c0a44db5aa28569a24644fb2c0c65d4f99e",
+  "readme_hash": "6187531d91223387c771d09780dfbd77e5d70432",
   "summary": {
-   "one_liner": "코딩 에이전트의 컨텍스트를 최적화하는 무료 로컬 플러그인",
+   "one_liner": "코딩 에이전트의 컨텍스트 창에서 도구 출력을 제거하는 무료 플러그인.",
    "features": [
-    "11개 코딩 에이전트에서 작동하며 데이터는 로컬에 저장됩니다.",
-    "제로 텔레메트리: 모든 사용 데이터가 사용자의 기기에 남습니다.",
-    "SQLite 인덱스를 사용하여 출력을 최적화하여 저장합니다.",
-    "오프라인에서도 설치 후 사용 가능합니다.",
-    "콘텐츠 데이터가 최소 99% 줄어듭니다."
+    "로컬 샌드박스에서 실행하여 모든 데이터를 기계에 저장.",
+    "제공된 출력 중 필요한 부분만 에이전트에 전달.",
+    "99% 이상의 데이터 압축률로 출력 크기 감소.",
+    "오프라인에서 설치 후 사용 가능하며 제로 텔레메트리.",
+    "다양한 11개 에이전트와 호환."
    ],
-   "audience": "코딩 에이전트의 출력 제어를 원하는 개발자에게 유용합니다.",
+   "audience": "코딩 에이전트의 성능을 최적화하고자 하는 개발자에게 유용함.",
    "install": [],
-   "example": "각종 코딩 에이전트와 함께 사용하여 컨텍스트를 최적화합니다.",
+   "example": "`context-mode setup`으로 설치 후, 다양한 도구 출력에서 99% 이상의 데이터 절약 가능.",
    "cautions": [
-    "Node 24.15.0 이상이 필요합니다.",
-    "Windows에서 Git for Windows를 추가해야 합니다."
+    "Node 24.15.0 이상이 필요함.",
+    "Windows에서는 Git for Windows 추가 필요.",
+    "플러그인 제거 시 `.context-mode` 디렉토리 유지 권장."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "davila7/claude-code-templates": {
   "readme_hash": "0189d48b3dac85f7c27931b2bbe52124386baaf1",
@@ -2215,26 +2190,27 @@
   "generated_at": "2026-11-21"
  },
  "OthmanAdi/planning-with-files": {
-  "readme_hash": "7a0ca8f31fd6f27c803a2582c66920a0e7564f72",
+  "readme_hash": "ffb608e174c3c0e829a63b755975b6627d2c4172",
   "summary": {
-   "one_liner": "AI 코딩 에이전트를 위한 Markdown 계획 스킬",
+   "one_liner": "AI 코딩 에이전트를 위한 마크다운 계획 스킬",
    "features": [
-    "상황 초기화 후 다시 작업을 시작할 수 있는 프로젝트 계획",
-    "세 개의 Markdown 파일로 단계, 이유, 결과 기록",
-    "60개 이상의 에이전트와 호환되는 기능",
-    "자동 복구와 명시적 모드로 과거 세션 기록 활용"
+    "프로젝트 계획 파일을 관리합니다.",
+    "상황 초기화 후 작업 재개를 지원합니다.",
+    "세 개의 마크다운 파일로 작업 단계를 기록합니다.",
+    "60개 이상의 에이전트와 호환됩니다.",
+    "Claude Code, Codex 등과 네이티브 통합됩니다."
    ],
    "audience": "AI 코딩 에이전트를 사용하는 개발자에게 유용합니다.",
    "install": [],
    "example": "",
    "cautions": [
-    "MIT 라이선스 사용",
-    "자동 복구 기능을 위한 프로젝트 파일 필요"
+    "MIT 라이선스 적용",
+    "의존성 관련 정보는 명시되어 있지 않음"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-18"
  },
  "JimLiu/baoyu-skills": {
   "readme_hash": "543af217ef7886b7a5f5109c065878365ee6c025",
@@ -2265,17 +2241,17 @@
   "generated_at": "2026-11-21"
  },
  "onlook-dev/onlook": {
-  "readme_hash": "a536aa46910b1101a80906bff54e7207d46f823a",
+  "readme_hash": "e80e1273812f94d00a93060c217405ddea3cc90a",
   "summary": {
-   "one_liner": "디자이너를 위한 오픈 소스 개발 도구",
+   "one_liner": "디자이너를 위한 오픈소스 AI 기반 개발 도구",
    "features": [
-    "AI와 함께 시각적으로 코드 작성과 편집 가능",
-    "현실적인 앱을 실시간으로 캔버스에서 디자인",
-    "자신의 에이전트를 연결하여 작업 자동화",
-    "로컬에서 완전한 코드 뱅크 접근 가능",
-    "HTML, PNG, PDF로 결과물 저장 및 공유"
+    "디자인 기반으로 실시간 앱을 시각적으로 구축해요.",
+    "사용자가 자신만의 AI 에이전트를 연결할 수 있어요.",
+    "실제 Git 레포를 열어 실제 제품을 디자인할 수 있어요.",
+    "로컬 우선 앱으로, 코드가 컴퓨터에 안전하게 저장돼요.",
+    "견고한 HTML, PNG, JPEG 또는 PDF로 내보내기가 가능해요."
    ],
-   "audience": "디자인과 개발을 함께 하는 전문가에게 유용합니다.",
+   "audience": "디자인과 코딩 경험을 통합하고 싶은 디자이너와 개발자에게 유용합니다.",
    "install": [
     {
      "label": "macOS",
@@ -2284,45 +2260,50 @@
     {
      "label": "Windows",
      "command": "Download"
-    },
-    {
-     "label": "Linux",
-     "command": "Join the Linux waitlist here"
     }
    ],
-   "example": "새로운 프로젝트를 시작한 후 원하는 디자인을 채팅창에 입력하여 진행합니다.",
+   "example": "",
    "cautions": [
-    "자체 서버에서 실행되므로 설치 시 필요한 구성 요소를 확인해야 함",
-    "소스 코드는 Apache 2.0 라이센스 하에 배포됨"
+    "Apache 2.0 라이센스 하에 배포됩니다.",
+    "Linux 아카이브가 아직 출시되지 않았습니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-11-27"
+  "generated_at": "2026-12-18"
  },
  "NVIDIA/SkillSpector": {
-  "readme_hash": "4bbc8ccf55491cac05a800c51807e3180aa218d3",
+  "readme_hash": "62865a277c8c5dd288b2df93fdef181d9d935664",
   "summary": {
-   "one_liner": "AI 에이전트 기술용 보안 스캐너.",
+   "one_liner": "AI 에이전트 스킬의 보안 취약점을 검사하는 스캐너입니다.",
    "features": [
-    "다양한 형식의 입력 지원: Git 저장소, URL, zip 파일 분석",
-    "71개 취약점 패턴: 데이터 유출, 권한 상승 등 포함",
-    "빠른 정적 분석과 선택적 LLM 의미 분석 제공",
-    "실시간 취약점 조회 기능: OSV.dev 기반 CVE 데이터",
-    "여러 출력 형식 지원: 터미널, JSON, Markdown 등"
+    "다양한 형식의 입력 지원: Git, URL, zip 파일, 디렉토리 및 단일 파일 스캔",
+    "71개의 취약점 패턴이 포함된 분석, 프롬프트 주입 및 데이터 유출 탐지",
+    "빠른 정적 분석과 선택적 LLM 의미 분석을 통한 두 단계 분석",
+    "실시간 CVE 데이터 쿼리와 옵션으로 로컬 스냅샷 제공",
+    "리포트는 터미널, JSON, Markdown 및 SARIF 형식으로 출력 가능"
    ],
-   "audience": "AI 에이전트 기술의 보안을 강화하고 싶은 개발자에게 유용함.",
-   "install": [],
-   "example": "skillspector scan ./my-skill/ 명령어로 기술을 스캔할 수 있습니다.",
+   "audience": "AI 에이전트 스킬을 사용하는 개발자와 연구자에게 유용합니다.",
+   "install": [
+    {
+     "label": "PyPI를 통한 안정적 설치",
+     "command": "uv tool install --python 3.13 skillspector"
+    },
+    {
+     "label": "MCP 추가 설치",
+     "command": "uv tool install --python 3.13 'skillspector[mcp]'"
+    }
+   ],
+   "example": "내 스킬 폴더에서 스캔을 수행하려면 skillspector scan ./my-skill/ --no-llm 실행하세요.",
    "cautions": [
-    "Python 3.12 또는 3.13 필요",
-    "윈도우 환경에서 WDAC 정책으로 인해 비서명 네이티브 모듈이 차단될 수 있음",
-    "설치 시 알려진 오픈소스 소프트웨어가 다운로드 및 설치됨"
+    "Python 3.12 또는 3.13이 필요하며, WDAC로 인해 스캔 시작이 차단될 수 있습니다.",
+    "허가되지 않은 모듈이 차단되면 스캔이 실패할 수 있습니다.",
+    "기타 의존성을 검토하고 라이센스를 확인해야 합니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-14"
+  "generated_at": "2026-12-18"
  },
  "titanwings/distilly": {
   "readme_hash": "0b8fe4e41b68c55c51eddeb5d503ecc4d6dd6bca",
@@ -2357,32 +2338,28 @@
   "generated_at": "2026-11-21"
  },
  "milind-soni/OpenMausBot": {
-  "readme_hash": "b371355e8fdb610bdd0dd4042bbf960f226fff3c",
+  "readme_hash": "61f1113e4a4347bb19f29a4dcce1975d8761adf3",
   "summary": {
-   "one_liner": "AI 봇을 이용한 채팅 앱으로, 사용자 친화적인 오픈소스 솔루션입니다.",
+   "one_liner": "Open-source Grok Bot 대안으로 개인 AI 봇 팀 제공",
    "features": [
-    "각 봇에 맞춤형 AI 모델을 설정할 수 있습니다.",
-    "클라우드 데스크탑을 통해 봇의 작업을 실시간으로 확인합니다.",
-    "사용자의 승인을 요구하는 안전한 권한 관리 기능을 제공합니다.",
-    "연결된 앱을 통해 다양한 서비스를 이용할 수 있습니다.",
-    "채팅 형식으로 봇을 관리하고 설정할 수 있습니다."
+    "자체 모델 선택 가능: 클로드와 코드엑스를 선택하여 사용할 수 있음.",
+    "모든 봇은 클라우드 컴퓨터를 제공, 데스크탑과 스크린 공유 가능.",
+    "행동 전에 승인 요청: 파일 변경 및 명령 실행 전에 확인 가능.",
+    "다양한 앱과 연결: 여러 앱을 한 번의 인증으로 사용할 수 있음.",
+    "채팅처럼 봇 관리: 봇을 채팅처럼 쉽게 핀 고정하거나 삭제할 수 있음."
    ],
-   "audience": "AI 봇을 활용하고자 하는 모든 사용자에게 유용합니다.",
-   "install": [
-    {
-     "label": "Mac 설치",
-     "command": "openmausbot team apply team.yaml"
-    }
-   ],
-   "example": "OpenMausBot을 통해 여러 AI 봇을 동시에 운영할 수 있습니다.",
+   "audience": "AI 봇을 개인적으로 활용하고 싶은 개발자 및 사용자에게 유용함.",
+   "install": [],
+   "example": "",
    "cautions": [
-    "오픈소스 라이센스는 Apache 2.0입니다.",
-    "Windows 및 Ubuntu에서는 별도의 옵션을 통해 호스트 제어가 필요합니다."
+    "클라우드 서버를 사용하지 않고도 로컬에서 운영 가능.",
+    "각 봇이 직접 컴퓨터 자원을 사용하므로 성능이 중요함.",
+    "사용 시 인증 정보 및 키 관리 주의 필요."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-18"
  },
  "slopus/happy": {
   "readme_hash": "7ef896666059841b5afb3dc40c9c7ac09105663c",
@@ -2474,28 +2451,28 @@
   "generated_at": "2026-11-21"
  },
  "czlonkowski/n8n-mcp": {
-  "readme_hash": "d0c3fc707dff46f0be3a36e07cf95e464d73eaae",
+  "readme_hash": "592942a643e4b9463c7905ca791b6e862f7e3678",
   "summary": {
-   "one_liner": "n8n-MCP: AI 지원 n8n 워크플로우 관리 서버",
+   "one_liner": "n8n에서 AI 비서와 함께 워크플로우를 관리하는 오픈 소스 MCP 서버",
    "features": [
-    "워크플로우 디버깅: 실패한 실행을 읽어 오류 및 누락된 항목을 분석합니다.",
-    "워크플로우 편집: 특정 노드에 대한 변경만 적용하여 효율적으로 수정합니다.",
-    "검증 및 수정: 노드 및 워크플로우를 검증하고 일반적인 오류를 자동 수정합니다.",
-    "테스트: 웹훅 및 트리거를 통해 워크플로우 실행을 테스트합니다.",
-    "다수의 n8n 인스턴스 관리: 여러 인스턴스를 등록하고 관리할 수 있습니다."
+    "워크플로우 디버깅: 실패한 실행을 읽고 에러 정보를 제공",
+    "워크플로우 수정: 선택적으로 노드 및 연결을 수정할 수 있음",
+    "유효성 검사: 잘못된 노드나 연결을 확인하고 수정",
+    "테스트 실행: 다양한 트리거를 통해 워크플로우 테스트 가능",
+    "인스턴스 관리: 자격 증명 생성 및 보안 감사 기능"
    ],
-   "audience": "n8n에서 AI 도구를 활용하여 워크플로우를 효율적으로 관리하려는 개발자에게 유용합니다.",
+   "audience": "n8n을 활용하는 개발자와 자동화 워크플로우 관리에 관심이 있는 사람에게 유용함.",
    "install": [],
-   "example": "n8n-MCP를 사용하여 여러 n8n 인스턴스를 연결하고 워크플로우를 관리할 수 있습니다.",
+   "example": "n8n 인스턴스에 연결하여 워크플로우를 수정할 수 있습니다.",
    "cautions": [
-    "AI 결과는 예측할 수 없으므로 중요한 워크플로우 변경은 복사본에서 테스트해야 합니다.",
-    "n8n-MCP는 실시간 워크플로우를 변경할 수 있습니다.",
-    "자동 수정 및 에러 분석 기능은 정확한 지식이 필요합니다."
+    "n8n API 접근 권한 필요",
+    "n8n 버전 1.x 이상에서 지원",
+    "저작권 및 라이센스는 MIT 적용"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-12"
+  "generated_at": "2026-12-18"
  },
  "steipete/CodexBar": {
   "readme_hash": "f1ef07df0deded4b2417aaa5be75385bd6e27744",
@@ -2597,32 +2574,41 @@
   "generated_at": "2026-11-27"
  },
  "jnMetaCode/agency-agents-zh": {
-  "readme_hash": "b750abc2842c5868b8d6c7dad03a2389419b39bb",
+  "readme_hash": "aa738fa49a393d27f46e297a67b286e8f280f967",
   "summary": {
-   "one_liner": "다양한 AI 전문가 역할을 지원하는 즉시 사용 가능한 라이브러리",
+   "one_liner": "즉插即용 AI 전문가 역할 277개, 다양한 도구 지원.",
    "features": [
-    "328개의 AI 전문가 역할 제공, 각 역할에 맞춘 독립적인 설정 및 과정",
-    "20가지 AI 프로그래밍 도구 지원, 즉시 설치 가능",
-    "간단한 자연어 입력으로 여러 전문가들이 협력",
-    "DAG 병렬 처리 및 기존 템플릿 사용 가능",
-    "한국 시장을 위한 64개의 원본 AI 역할 포함"
+    "전문가 역할 328개, 독립 인물과 프로세스 제공.",
+    "20종 AI 도구 지원, 쉽게 통합 가능.",
+    "직관적인 API 통합으로 코드 없는 개발 환경 구현.",
+    "다양한 마케팅 및 금융 분야의 원주율 제공.",
+    "무료 온-라인과 오프라인 교육 과정 지원."
    ],
-   "audience": "AI 개발자 및 팀에게 유용함",
+   "audience": "AI 도구 및 전문가 역할을 활용하고자 하는 개발자 및 기업에 유용함.",
    "install": [
     {
      "label": "npm으로 설치",
      "command": "npm install agency-agents-zh"
+    },
+    {
+     "label": "CLI 설치",
+     "command": "npm install -g agency-orchestrator"
+    },
+    {
+     "label": "도구 설치",
+     "command": "./scripts/install.sh"
     }
    ],
-   "example": "다수의 AI 전문가 역할을 사용하여 프로젝트를 자동으로 조정할 수 있음.",
+   "example": "간단한 명령으로 여러 AI 전문가 조합하여 작업 수행.",
    "cautions": [
-    "라이선스는 MIT, 다양한 AI 도구에 의존함",
-    "자체 설치 스크립트가 필요할 수 있음"
+    "MIT 라이센스 사용.",
+    "특정 AI 도구에 의존하므로 사전 설치 필요.",
+    "대규모 데이터 처리 시 주의 필요."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-02"
+  "generated_at": "2026-12-18"
  },
  "latent-spaces/brag": {
   "readme_hash": "f039690fe24492c3a114602957941ee1a65ff6cc",
@@ -2660,34 +2646,40 @@
   "generated_at": "2026-12-17"
  },
  "Vincentwei1021/video-shotcraft": {
-  "readme_hash": "04629ac54653ebfb6c09206791eaee91d52285ba",
+  "readme_hash": "db85548c724583260f791810ad4610af14c3809c",
   "summary": {
-   "one_liner": "비디오 프로모션을 만드는 AI 도구입니다.",
+   "one_liner": "Claude Code와 Codex를 위한 AI 비디오 기술",
    "features": [
-    "124개 샷 레시피 카드를 제공합니다.",
-    "Remotion을 사용하여 동영상을 애니메이션 처리합니다.",
-    "비트에 맞춰 사운드 디자인을 추가합니다.",
-    "JianYing(캡컷 CN)으로 내보내기 기능이 있습니다.",
-    "사용자가 정의한 페이지를 캡처하여 비디오 생성."
+    "제품 프로모션을 위한 자동화된 비디오 제작 기능",
+    "캡처한 페이지에서 이미지를 기반으로 편집 가능한 MP4 출력",
+    "음악 비트에 맞춘 애니메이션과 사운드 디자인",
+    "모션 작업대에서 추가적인 편집 기능 제공",
+    "JianYing(CapCut CN) 프로젝트로 내보내기 기능"
    ],
-   "audience": "제품 프로모션 영상을 만들고자 하는 사람에게 유용합니다.",
+   "audience": "비디오 프로모션을 제작하고자 하는 사용자에게 유용합니다.",
    "install": [
     {
-     "label": "CLI 설치",
+     "label": "일반 설치",
+     "command": "Install this skill for me: https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+     "label": "CLI로 설치",
      "command": "npx skills add Vincentwei1021/video-shotcraft"
+    },
+    {
+     "label": "수동 설치",
+     "command": "git clone https://github.com/Vincentwei1021/video-shotcraft.git\ncd video-shotcraft\nln -s \"$(pwd)\" ~/.claude/skills/video-shotcraft   # Claude Code\nln -s \"$(pwd)\" ~/.codex/skills/video-shotcraft    # Codex"
     }
    ],
-   "example": "제품 프로모션을 만들라고 말하면 자동으로 비디오를 생성합니다.",
+   "example": "비디오-샷크래프트를 사용해 우리 제품의 프로모션을 만들어라.",
    "cautions": [
-    "Node.js 및 npm이 필요합니다.",
-    "ffmpeg 및 ffprobe가 필요합니다.",
-    "puppeteer는 페이지 캡처 용도로 필요합니다.",
-    "비디오 생성 후 편집을 위한 Motion Workbench 제공."
+    "Node.js와 npm, ffmpeg 필요",
+    "Remotion 라이센스는 개인 및 소규모 팀은 무료, 기업은 유료 필요할 수 있음"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-13"
+  "generated_at": "2026-12-18"
  },
  "google/elephant-goldfish-model": {
   "readme_hash": "117d77c9e6404de09a1bf51f0d74aa4474f81f97",
@@ -2893,37 +2885,37 @@
   "generated_at": "2026-12-09"
  },
  "lidge-jun/opencodex": {
-  "readme_hash": "2ba02b09a35735afda1658d343147cacfe4bb8f6",
+  "readme_hash": "82ee2b2968f348bb1bb7eb5ee1b91eb2ee1c4441",
   "summary": {
-   "one_liner": "OpenAI Codex 및 Claude Code를 위한 유니버설 프록시",
+   "one_liner": "OpenAI Codex 및 Claude Code를 위한 범용 제공자 프록시",
    "features": [
-    "다양한 LLM(Claude, Gemini, Grok 등)을 Codex와 통합",
-    "40개 이상의 제공자를 지원하여 유연한 모델 관리",
-    "웹 대시보드를 통한 손쉬운 설정 및 모니터링",
-    "API 호출과 피드백을 위한 대화형 CLI 지원",
-    "서브 에이전트로 기능 라우팅 및 모델 관리"
+    "각기 다른 AI 모델에 대한 통합 접근 제공",
+    "40+ 지원되는 도구와의 연결 가능",
+    "상태 대시보드를 통한 실시간 모니터링",
+    "간편한 API 키 관리와 OAuth 지원",
+    "서브 에이전트 및 조합 모델 기능 제공"
    ],
-   "audience": "AI 코딩 도구와 모델을 통합하고 싶은 개발자에게 유용함.",
+   "audience": "AI 모델 및 도구를 사용하는 개발자들에게 유용합니다.",
    "install": [
     {
-     "label": "CLI 설치",
+     "label": "설치",
      "command": "npm install -g --allow-scripts=bun @bitkyc08/opencodex"
     },
     {
-     "label": "프록시 시작",
+     "label": "시작",
      "command": "ocx start"
     }
    ],
-   "example": "OpenCode 대시보드에 접속하여 제공자 추가 및 모델 선택 후 사용.",
+   "example": "프록시와 대시보드를 로컬에서 실행하여 여러 AI 모델을 사용할 수 있습니다.",
    "cautions": [
-    "Node.js 18 이상이 필요함.",
-    "Linux에서는 AppIndicator를 지원해야 함.",
-    "지원되는 모든 플랫폼에서 테스트되었으며, UI 의존성 없음."
+    "Node.js 18버전 이상 필요",
+    "Bun 런타임이 자동으로 설치됨",
+    "기본 포트는 localhost:10100"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-03"
+  "generated_at": "2026-12-18"
  },
  "rowboatlabs/rowboat": {
   "readme_hash": "4a89cd18e989b2f6825246405cf18c2c43add1f7",
@@ -3023,28 +3015,28 @@
   "generated_at": "2026-12-16"
  },
  "AgriciDaniel/claude-obsidian": {
-  "readme_hash": "d12738f6bb351f06ff26ac0ebc0f3f7883228638",
+  "readme_hash": "a670ceec124aeb5b6aa269966570769a8f077b2d",
   "summary": {
-   "one_liner": "Obsidian과 Claude Code를 위한 AI 2차 뇌, 오픈 소스 플러그인.",
+   "one_liner": "Obsidian을 위한 AI 기반의 개인 지식 관리 시스템.",
    "features": [
-    "원본 자료를 보존하며 연결된 페이지로 변환.",
-    "AI가 귀하의 메모에서 인용된 답변 제공.",
-    "노트의 링크와 맵을 생성하여 새로운 아이디어를 연결.",
-    "모든 변경 사항은 안전하게 저장 및 롤백 가능.",
-    "Markdown 파일로 로컬에서 관리, 클라우드 의존성 없음."
+    "소스 자료를 읽고 연결된 노트를 생성합니다.",
+    "Markdown 형식의 노드를 안전하게 관리합니다.",
+    "기존 노트와 연결하여 새로운 아이디어를 확장합니다.",
+    "질문에 대해 기존 노트로부터 답변을 제공합니다.",
+    "링크 점검을 통해 유효하지 않은 링크를 찾아냅니다."
    ],
-   "audience": "연구자, 작가, 팀원 등으로 Markdown에 프로젝트 지식을 보관하는 사람들에게 유용함.",
+   "audience": "연구자, 학생, 작가 및 팀에 유용한 도구입니다.",
    "install": [],
-   "example": "이 노트는 Claude를 통해 새로운 정보를 연결하여 성장합니다.",
+   "example": "자료를 inbox/에 추가하면 Claude가 이를 읽고 노트를 생성합니다.",
    "cautions": [
-    "Python 3.11 이상 필요, MIT 라이선스.",
-    "웹 연구 및 원격 모델 사용 시 사용자 동의 필요.",
-    "기존 노트와의 충돌을 방지하도록 설계됨."
+    "Python 3.11 이상 및 Claude Code 필요.",
+    "MIT 라이센스.",
+    "Obsidian 없이 사용 가능하지만 시각적 효과를 위해 추천."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-03"
+  "generated_at": "2026-12-18"
  },
  "ParadevAI/Paradev": {
   "readme_hash": "67bd1e1f6882c08b177dcb68fcfc01a7abd11ad8",
@@ -3175,33 +3167,33 @@
   "generated_at": "2026-11-21"
  },
  "NanmiCoder/cc-haha": {
-  "readme_hash": "b55683601c46a6682c9a4ed757d35148297302d1",
+  "readme_hash": "17a2e931d63bd5206b311b4f789dbff33ed7be7e",
   "summary": {
-   "one_liner": "AI 에이전트를 위한 크로스 플랫폼 데스크탑 워크스페이스",
+   "one_liner": "다중 에이전트 및 코딩 작업을 위한 크로스 플랫폼 데스크탑 워크스페이스",
    "features": [
-    "다중 세션 및 전체 검색 기능 제공",
-    "내장 브라우저 미리보기와 파일 단위 변경 검토",
-    "다양한 모델 지원 및 선택 가능",
-    "모바일 앱과 H5를 통한 원거리 제어 기능",
-    "에이전트 팀 협업 및 동적 워크플로우 구성"
+    "다중 에이전트 협업 기능으로 팀 작업 효율성 향상",
+    "Git 작업 트리, 코드 diff 및 권한 승인 기능 제공",
+    "다양한 AI 모델 지원으로 유연한 작업 수행",
+    "모바일 앱과 원격 액세스 기능으로 장소에 구애받지 않음",
+    "통합된 기술 시장으로 다양한 스킬과 도구 이용 가능"
    ],
-   "audience": "AI를 활용하는 개발자 및 팀에게 유용함.",
+   "audience": "AI 에이전트를 활용하는 개발자와 팀에 유용함",
    "install": [
     {
-     "label": "데스크탑 설치",
-     "command": "Releases에서 macOS / Windows / Linux 데스크탑 설치 패키지 다운로드"
+     "label": "설치 방법",
+     "command": "Releases에서 macOS / Windows / Linux 설치 패키지를 다운로드"
     }
    ],
-   "example": "PC와 모바일 기기를 연동하여 AI 작업을 원격으로 관리할 수 있습니다.",
+   "example": "포함된 모바일 앱을 통해 컴퓨터에 연결하여 업무를 관리할 수 있습니다.",
    "cautions": [
-    "macOS에서는 서명 및 공증이 필요함",
-    "Windows에서 SmartScreen 경고가 나타날 수 있음",
-    "iOS 앱은 TestFlight를 통해 설치 필요"
+    "반드시 OS에서의 권한을 확인해야 합니다.",
+    "베타 기능이 포함되어 있을 수 있습니다.",
+    "서명되지 않은 패키지를 사용할 경우 수동으로 승인해야 할 수 있습니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-12"
+  "generated_at": "2026-12-18"
  },
  "yusufkaraaslan/Skill_Seekers": {
   "readme_hash": "5818cf3fa3577dcf34a476a2d44e32bec4322915",
@@ -3580,26 +3572,27 @@
   "generated_at": "2026-11-22"
  },
  "Piebald-AI/claude-code-system-prompts": {
-  "readme_hash": "f3b3ba1d67ba0827cda090a0d2613c72624cc13b",
+  "readme_hash": "95e78ddb25adc2a1bc78ea2c36ba0fc30832c0db",
   "summary": {
-   "one_liner": "Claude Code의 시스템 프롬프트 및 유틸리티 도구 모음",
+   "one_liner": "Claude Code의 다양한 시스템 프롬프트를 탐색하고 분석하는 도구입니다.",
    "features": [
-    "다양한 환경에 따라 조건부로 추가되는 시스템 프롬프트",
-    "내장 도구 설명과 그에 따른 프롬프트 제공",
-    "다양한 서브 에이전트에 대한 별도의 시스템 프롬프트",
-    "사용자 정의 프롬프트 수정 가능"
+    "시스템 프롬프트를 환경에 맞게 조정하여 사용합니다.",
+    "내장 도구 및 에이전트의 설명을 제공합니다.",
+    "코드 변경에 대한 포괄적인 보안 리뷰를 수행합니다.",
+    "사용자 정의 프롬프트를 수정하여 적용할 수 있습니다.",
+    "작업 목록과 진행 상황을 추적하는 기능을 포함합니다."
    ],
-   "audience": "Claude Code를 사용하는 개발자들에게 유용합니다.",
+   "audience": "AI 개발 경험을 향상시키고자 하는 개발자에게 유용합니다.",
    "install": [],
    "example": "",
    "cautions": [
-    "JavaScript가 포함된 버전에서 개인 프롬프트 수정 필요",
-    "각 세션에 따라 프롬프트 수가 달라질 수 있음"
+    "특정 권한 및 의존성 요구 사항 확인 필요.",
+    "버전 간 호환성 문제 발생 가능."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-17"
+  "generated_at": "2026-12-18"
  },
  "humanlayer/humanlayer": {
   "readme_hash": "df8c7c8b9a45d1979b9cf3f8165011defa8afe3d",
@@ -3780,33 +3773,37 @@
   "generated_at": "2026-11-22"
  },
  "Jeffallan/claude-skills": {
-  "readme_hash": "1aec5b7a35bbc2eaec608d87d14fd68539a82705",
+  "readme_hash": "410069524e2461aeb90fe6577727065ec528e3ee",
   "summary": {
-   "one_liner": "풀스택 개발자를 위한 72가지 전문 스킬을 제공합니다.",
+   "one_liner": "풀스택 개발자를 위한 71개의 전문 기술 모음입니다.",
    "features": [
-    "자동 활성화되는 스킬 기반 작업 패턴 제공",
-    "고급 프로젝트 워크플로우 관리 및 스펙 생성 기능",
-    "다양한 트래커와의 통합 지원"
+    "다양한 언어 및 프레임워크에 대한 전문 기술을 제공",
+    "복잡한 작업을 위한 멀티 스킬 워크플로 지원",
+    "기능 개발, 버그 조사, 보안 강화 자동화",
+    "현재 상태와 가정을 검토하는 컨텍스트 엔지니어링 기능",
+    "트래커와의 통합을 위한 다양한 어댑터 지원"
    ],
-   "audience": "풀스택 개발자 및 AI 기반 코드 작업을 사용하는 팀에 유용합니다.",
+   "audience": "풀스택 개발자 및 팀에 유용합니다.",
    "install": [
     {
-     "label": "플러그인 설치",
+     "label": "첫 번째 설치",
      "command": "/plugin marketplace add jeffallan/claude-skills"
     },
     {
-     "label": "스킬 설치",
+     "label": "기술 설치",
      "command": "/plugin install fullstack-dev-skills@fullstack-dev-skills"
     }
    ],
-   "example": "JWT 인증을 NestJS API에 구현하려면 'Implement JWT authentication in my NestJS API'와 요청하세요.",
+   "example": "JWT 인증을 NestJS API에 구현하려면 요청하세요.",
    "cautions": [
-    "uv 필요, '.claude/workflow-config.json' 설정 파일 요구"
+    "우븐 값과 .claude/workflow-config.json 필요",
+    "MIT 라이센스",
+    "uv 패키지 의존성"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-08"
+  "generated_at": "2026-12-18"
  },
  "adongwanai/AgentGuide": {
   "readme_hash": "eee13e076a12628a016ab85e8246ca058f5d1a12",
@@ -3918,28 +3915,31 @@
   "generated_at": "2026-11-22"
  },
  "JuneYaooo/rea-video": {
-  "readme_hash": "d214aa2b2c0be9b7589d4e483744a66fc8ca9a7e",
+  "readme_hash": "4c22627a5ffb016dd4c771a382e9ae6b29749b25",
   "summary": {
-   "one_liner": "데이터를 기반으로 비디오를 분해하고 재창조하는 도구입니다.",
+   "one_liner": "모든 비디오를 엔지니어링하는 오픈 소스 도구",
    "features": [
-    "AI가 생성한 비디오와 실제 촬영된 비디오를 구분합니다.",
-    "비디오의 각 장면을 신속하게 분석하고 보고서를 생성합니다.",
-    "모델에 맞춰 재창작 계획을 자동으로 수립합니다.",
-    "비디오 분해 결과를 VIDEO.md 형식으로 출력합니다.",
-    "다양한 비디오 형식에 대한 분석을 지원합니다."
+    "비디오를 촬영, AI 생성 또는 코드로 제작되었는지 분석합니다.",
+    "작업 흐름에 따라 CLI를 설치하고 실행할 수 있습니다.",
+    "각 샷에 대한 보고서 및 리포트를 제공합니다.",
+    "영상 분석 및 재구성을 위한 구조화된 OUTPUT 제공"
    ],
-   "audience": "비디오 제작 및 분석에 관심이 있는 개발자와 콘텐츠 제작자에게 유용합니다.",
-   "install": [],
-   "example": "비디오를 분석한 후, 재창조할 수 있는 계획을 제공합니다.",
+   "audience": "비디오 제작 및 분석에 관심 있는 모든 사람에게 유용합니다.",
+   "install": [
+    {
+     "label": "CLI 설치",
+     "command": "Install https://github.com/JuneYaooo/rea-video, then break down this video: /path/to/video.mp4"
+    }
+   ],
+   "example": "샘플 비디오는 docs/cases/videos/에 있습니다.",
    "cautions": [
-    "ffmpeg 및 Python 3.10 이상의 설치가 필요합니다.",
-    "비디오-capable 모델이 필요할 수 있습니다.",
-    "해당 툴은 비상업적인 용도로 사용해야 합니다."
+    "Python 3.10+ 및 ffmpeg가 필요합니다.",
+    "스팸에 주의하세요. 해당 프로젝트와 관련 없는 토큰에 유의하세요."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-08"
+  "generated_at": "2026-12-18"
  },
  "cobusgreyling/loop-engineering": {
   "readme_hash": "d7ce9d5a6b0d7bc2fadbd60fe45e6ef96e373589",
@@ -4607,20 +4607,19 @@
   "generated_at": "2026-11-23"
  },
  "anbeime/skill": {
-  "readme_hash": "f928f4a72db612cd5c2c84438d77f81af06104e8",
+  "readme_hash": "e128b82d82a363fbb707a0032c86801c675038fe",
   "summary": {
-   "one_liner": "최신 AI Agent 기술 라이브러리로 다양한 분야의 기술을 제공합니다.",
+   "one_liner": "최신 AI Agent 기술을 포함한 종합 기술 라이브러리입니다.",
    "features": [
-    "자동 업데이트를 통해 최신 상태 유지",
-    "중국어 콘텐츠를 포함한 로컬 기술 제공",
-    "다양한 기능으로 지능형 분류",
-    "JSON 및 CSV 형식으로 데이터 내보내기 지원",
-    "다양한 분야의 기술 패키지 제공"
+    "자동 업데이트: 데이터와 인기 기술을 매일 자동으로 동기화합니다.",
+    "이중 기술 라이브러리: 공식 기술과 현지 기술을 모두 포함합니다.",
+    "스마트 분류: 기능과 출처에 따라 기술을 정리합니다.",
+    "데이터 내보내기: JSON 및 CSV 형식으로 데이터를 내보낼 수 있습니다."
    ],
-   "audience": "AI 개발자와 콘텐츠 제작자에게 유용합니다.",
+   "audience": "AI 기술에 관심이 있는 개발자와 연구자에게 유용합니다.",
    "install": [
     {
-     "label": "저장소 클론",
+     "label": "Git 클론",
      "command": "git clone https://github.com/anbeime/skill.git"
     },
     {
@@ -4628,24 +4627,28 @@
      "command": "pip install -r requirements.txt"
     },
     {
-     "label": "최초 업데이트 실행",
+     "label": "업데이트 실행",
      "command": "python main.py --once"
     },
     {
-     "label": "데이터 통계 표시",
-     "command": "python main.py --stats"
+     "label": "정기 업데이트 시작",
+     "command": "python main.py --daemon"
+    },
+    {
+     "label": "CSV로 내보내기",
+     "command": "python main.py --export skills.csv"
     }
    ],
-   "example": "로컬 기술 리스트나 공식 기술 리스트를 확인할 수 있습니다.",
+   "example": "온라인 기술 상점을 방문하거나 로컬 파일을 확인할 수 있습니다.",
    "cautions": [
-    "CC BY-NC 4.0 라이선스 적용",
-    "외부 LLM을 사용하지 않음",
-    "사용자 데이터 유출 방지"
+    "세부 기능 사용을 위해 적절한 권한이 필요합니다.",
+    "기술 관리 도구는 현지 실행 환경에 따라 다를 수 있습니다.",
+    "이 프로젝트는 CC BY-NC 4.0 라이선스에 따라 제공됩니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "kajisho5/ffmpeg-skill": {
   "readme_hash": "51a483525169ad0e3c874b968290194240660b84",
@@ -4902,27 +4905,40 @@
   "generated_at": "2026-12-03"
  },
  "mvschwarz/openrig": {
-  "readme_hash": "8f3c1a8f2d541244bae78b441085b092eba9d084",
+  "readme_hash": "031e99e53de70a9f3bbeea7b908711001e2d416c",
   "summary": {
-   "one_liner": "AI 코딩 에이전트 네트워크를 구축하고 운영하는 오픈소스 소프트웨어.",
+   "one_liner": "AI 에이전트 네트워크를 구축하는 오픈 소스 소프트웨어.",
    "features": [
-    "YAML로 에이전트 팀 정의 및 실행",
-    "Claude Code와 Codex를 통합하여 관리",
-    "지속적인 팀워크와 컨텍스트 유지",
-    "단일 명령으로 에이전트 팀 시작"
+    "YAML로 에이전트 팀 정의 및 시작.",
+    "웹 대시보드에서 에이전트 관리.",
+    "Codex와 Claude Code 통합 기능.",
+    "미션 기록 및 결과 확인 기능."
    ],
-   "audience": "AI 코딩 환경을 구축하고 싶은 개발자에게 유용합니다.",
-   "install": [],
-   "example": "서버에서 rig 명령어를 통해 에이전트를 설정하고 여러 작업을 조정합니다.",
+   "audience": "AI 개발 및 코딩 에이전트를 사용하는 개발자에게 유용함.",
+   "install": [
+    {
+     "label": "npm 설치",
+     "command": "npm install -g @openrig/cli"
+    },
+    {
+     "label": "설정",
+     "command": "rig setup"
+    },
+    {
+     "label": "팀 시작",
+     "command": "rig up starter --cwd ."
+    }
+   ],
+   "example": "OpenRig를 사용하여 에이전트 팀을 구성하고 업무를 수행할 수 있습니다.",
    "cautions": [
-    "Node.js 22 이상 필요",
-    "tmux 설치 필요",
-    "기본적으로 넓은 권한을 부여함"
+    "Node.js 22 이상 필요.",
+    "Claude Code와 Codex 로그인이 필요함.",
+    "기본적으로 에이전트는 폭넓은 권한을 가짐."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-13"
+  "generated_at": "2026-12-18"
  },
  "patch-gg/pixelfx": {
   "readme_hash": "8e193012e0fdbe1b28390d907e3a449f1d40872b",
@@ -5077,31 +5093,28 @@
   "generated_at": "2026-12-11"
  },
  "erkamyaman/rust-anything": {
-  "readme_hash": "00ea75cd0ba069fcd2fbb4d4e64ff81989cb82c7",
+  "readme_hash": "4cbba09eeb0c2bd2dad16d2a3c45de03458b8c59",
   "summary": {
-   "one_liner": "Rust를 활용해 기존 프로그램을 점진적으로 다시 작성할 수 있는 도구입니다.",
+   "one_liner": "앱을 Rust로 점진적으로 재작성할 수 있는 도구",
    "features": [
-    "기존 프로그램과 비교해 Rust 포트를 검증합니다.",
-    "Cargo를 이용해 쉽게 설치할 수 있습니다.",
-    "로컬에서 코딩 에이전트 없이 실행할 수 있습니다.",
-    "기본 코드를 기록하고 분석하여 점진적 마이그레이션을 지원합니다."
+    "Rust로의 코드 포팅과 원본 비교 기능",
+    "코드의 차이를 시각적으로 확인할 수 있는 도구 제공",
+    "다양한 언어 지원: TypeScript, Python, Go 등",
+    "로컬에서 코드 실행 없이 분석 가능",
+    "저장소나 계정 등록 없이 사용 가능"
    ],
-   "audience": "Rust로 기존 코드를 리팩토링하려는 개발자에게 유용합니다.",
-   "install": [
-    {
-     "label": "Cargo로 설치",
-     "command": "cargo install rust-anything"
-    }
-   ],
-   "example": "이 도구를 사용하여 기존의 TypeScript 함수를 Rust로 포팅할 수 있습니다.",
+   "audience": "Rust로 앱을 포팅하고 싶은 개발자에게 유용함",
+   "install": [],
+   "example": "실행 결과를 비교하고 차이를 확인하는 프로세스 지원",
    "cautions": [
-    "MIT 라이선스 하에 배포됩니다.",
-    "최신 Rust 환경이 필요합니다."
+    "MIT 라이센스",
+    "적절한 도구와 의존성이 필요함",
+    "사전 준비가 필요할 수 있음"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-17"
+  "generated_at": "2026-12-18"
  },
  "Maciek-roboblog/Claude-Code-Usage-Monitor": {
   "readme_hash": "c8f724b8b1f50f7f3e43da5bcc570661ca7b4528",
@@ -5244,15 +5257,16 @@
   "generated_at": "2026-12-15"
  },
  "microsoft/TokenEconomizer": {
-  "readme_hash": "75ef94602902116f643c72a6235fdcd9b1dbc57a",
+  "readme_hash": "dc0dff997460f5c385864b71cf5c7d78678a9475",
   "summary": {
-   "one_liner": "코딩 에이전트를 위한 경험 기반 비용 절감 도구",
+   "one_liner": "코딩 에이전트의 비용을 효율적으로 관리하는 도구입니다.",
    "features": [
-    "마이크로 스킬: 저장소 작동 방식을 기억해 리드미를 간소화합니다.",
-    "툴 프루닝: 사용되지 않는 툴 로딩을 방지합니다.",
-    "실패 루프 개입: 에이전트가 멈추었을 때 개입하여 새로운 접근 방식을 시도하게 합니다."
+    "비용 절감: 18.4–30.9% 낮춘 평균 비용 기록.",
+    "마이크로 기술: 레포지토리 내 작업을 기억하여 반복되는 학습 방지.",
+    "도구 정리: 사용하지 않는 도구를 자동으로 제외하여 최적화.",
+    "실패 루프 개입: 지속적인 실패 시 에이전트에 새로운 접근법 제안."
    ],
-   "audience": "코딩 에이전트를 효율적으로 운영하고 싶은 개발자에게 유용합니다.",
+   "audience": "코딩 에이전트를 활용하는 개발자들에게 유용합니다.",
    "install": [
     {
      "label": "Claude Code",
@@ -5271,20 +5285,20 @@
      "command": "pi install git:github.com/microsoft/TokenEconomizer"
     },
     {
-     "label": "Factory Droid",
+     "label": "Factory Droid (experimental)",
      "command": "git clone https://github.com/microsoft/TokenEconomizer.git\ncd TokenEconomizer\npython scripts/build_plugin.py --droid\ndroid plugin marketplace add \"$PWD/dist/tokeneconomizer-droid\"\ndroid plugin install tokeneconomizer@tokeneconomizer-droid --scope user"
     }
    ],
-   "example": "다양한 에이전트와 함께 사용할 수 있는 플러그인입니다.",
+   "example": "TokenEconomizer는 에이전트가 실행한 세션에서 행동 패턴을 학습하여 효율성을 높입니다.",
    "cautions": [
-    "Python 3.10 이상의 환경이 필요합니다.",
-    "라이선스는 MIT입니다.",
-    "실험적 기능이 포함된 일부 지원 범위가 제한적입니다."
+    "Python 3.10 이상이 필요합니다.",
+    "각 에이전트별로 지원되는 버전이 다릅니다.",
+    "베타 버전 기능이 포함된 실험적 지원에 주의해야 합니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-17"
+  "generated_at": "2026-12-18"
  },
  "ScrapeCreators/social-media-research-skills": {
   "readme_hash": "9e2c167bf4c7e2b9bd9a0e25c67582a97f78c317",
@@ -5441,17 +5455,17 @@
   "generated_at": "2026-12-01"
  },
  "ersinkoc/phonebox": {
-  "readme_hash": "d95cdb0aa669c47fbcad426a05bd006d2ba8084b",
+  "readme_hash": "05c5c54b976e533e5794195b8e24e52e98f5ceae",
   "summary": {
-   "one_liner": "오래된 안드로이드 폰을 데스크 패널로 변환해주는 도구입니다.",
+   "one_liner": "오래된 안드로이드폰을 커스터마이즈 가능한 데스크 패널로 변환합니다.",
    "features": [
-    "165개의 위젯과 34개의 템플릿 제공",
-    "USB 또는 Wi-Fi를 통한 터치 컨트롤 지원",
-    "PC 모니터링 및 AI 코딩 세션 기능",
-    "자동화 및 웹훅 알림 기능",
+    "165개의 위젯과 35개의 템플릿으로 패널 구성",
+    "USB 또는 Wi-Fi로 컴퓨터와 연결하여 시스템 모니터링",
+    "AI 코딩 세션 및 미디어 제어 지원",
+    "클라우드 서비스 없이 오프라인에서 사용 가능",
     "다양한 언어 지원"
    ],
-   "audience": "오래된 안드로이드 폰을 활용하고자 하는 사용자에게 유용합니다.",
+   "audience": "구식 안드로이드폰을 활용하고 싶은 사용자에게 유용합니다.",
    "install": [
     {
      "label": "Windows 설치",
@@ -5462,29 +5476,29 @@
      "command": "curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash"
     }
    ],
-   "example": "PC 모니터링, 음악 제어 및 AI 코딩 세션을 지원합니다.",
+   "example": "PC 모니터링, AI 코딩 세션 및 음악 제어 등 다양한 기능을 제공.",
    "cautions": [
-    "USB 디버깅 기능 필요",
-    "안드로이드 5.0 이상에서 작동",
-    "릴리스 에이전트는 아직 서명되지 않음"
+    "USB 디버깅을 활성화해야 하며, 신뢰할 수 있는 컴퓨터에서만 권한 부여 필요",
+    "앱은 공식 스토어에 없으며, 이 저장소에서만 다운로드 가능",
+    "Windows는 ARM64에서 Windows 11에서만 지원"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-17"
+  "generated_at": "2026-12-18"
  },
  "garrytan/gstack": {
-  "readme_hash": "6e8d812743a04b0a584faeb5a4548cd95b8f25b8",
+  "readme_hash": "516a2d0cf6538dd63078e3e0ad87854bb28b9777",
   "summary": {
-   "one_liner": "신뢰할 수 있는 에이전트 작성 코드를 배포하세요.",
+   "one_liner": "신뢰할 수 있는 에이전트 작성 코드를 운송하는 도구입니다.",
    "features": [
-    "차단 버그를 잡는 리뷰 기능",
-    "파괴적 명령을 차단하는 가드 기능",
-    "테스트와 결과를 담은 PR 자동 생성",
-    "실제 브라우저에서 QA 테스트 수행",
-    "다양한 AI 에이전트와의 통합 기능"
+    "코드 리뷰로 프로덕션 버그를 탐지하여 품질 보장",
+    "파괴적인 명령을 차단하는 보호 기능 제공",
+    "테스트 및 문서 확인 후 PR을 여는 자동화 기능",
+    "실제 브라우저에서 버그를 재현하고 수정하는 QA 기능",
+    "슬래시 명령어로 다양한 역할 수행"
    ],
-   "audience": "코드 리뷰와 품질 보증을 필요로 하는 개발자에게 유용합니다.",
+   "audience": "코드를 검토하고 품질을 보장하려는 개발자들",
    "install": [
     {
      "label": "Capy",
@@ -5499,43 +5513,41 @@
      "command": "Install gstack from https://github.com/garrytan/gstack"
     }
    ],
-   "example": "로컬 변경 사항이 있는 상태에서 `/review`를 실행하세요.",
+   "example": "새로운 아이디어를 작성하기 위해 /office-hours를 실행하고, 코드 변경사항을 기반으로 /review를 실행하여 버그를 탐지합니다.",
    "cautions": [
-    "Git, Bun, Node.js 의존성이 필요합니다.",
-    "중대한 변경 없이 설치해야 합니다.",
-    "면허는 MIT로, 무료로 제공됩니다."
+    "Git 및 Bun이 필요하며, Windows의 경우 Node.js 선택 사항",
+    "설치 시 권한 및 의존성 요구 사항 확인 필요"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-18"
  },
  "atuinsh/atuin": {
-  "readme_hash": "68aab3d7c7b9e751d883c478e5851f7549493eea",
+  "readme_hash": "cbe01214207690aabd12ac3534fd54cd8c3a0757",
   "summary": {
-   "one_liner": "터미널 활동을 기록하고 AI 에이전트 세션을 관리하는 도구",
+   "one_liner": "쉘 히스토리와 AI 에이전트 세션을 검색하고 동기화하는 도구",
    "features": [
-    "SQLite 데이터베이스를 사용하여 쉘 히스토리를 관리합니다.",
-    "에이전트 스레드를 캡처하여 다른 기기에서 이어서 사용할 수 있습니다.",
-    "모든 명령어에 대해 검색과 편집 기능을 제공합니다.",
-    "히스토리와 스레드를 안전하게 동기화 할 수 있습니다."
+    "쉘 기록 검색: Ctrl+R로 이전 명령어를 검색할 수 있습니다.",
+    "Atuin Threads: 코딩 에이전트와 세션 히스토리 공유 가능",
+    "SSL을 통한 안전한 동기화: 클라우드 또는 사용자 지정 서버 지원",
+    "오프라인 사용 가능: 계정 없이도 로컬에서 작업 진행 가능"
    ],
-   "audience": "이런 터미널 경험을 원하는 개발자에게 유용합니다.",
+   "audience": "개발자와 AI 에이전트를 사용하는 사용자에게 유용합니다.",
    "install": [
     {
-     "label": "설치",
+     "label": "Quick Start",
      "command": "curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh"
     }
    ],
-   "example": "Ctrl+R을 눌러 쉘 히스토리를 검색할 수 있습니다.",
+   "example": "atuin search --exit 0 --after \"yesterday 3pm\" make 명령어로 필터링할 수 있습니다.",
    "cautions": [
-    "AI 기능은 선택적이며, 설치 시 옵션을 제공합니다.",
-    "데이터를 동기화하기 위해 필요한 권한이 있습니다."
+    "SQLite 설치 필요, 동기화하기 위해 Atuin 클라우드나 개인 서버 설정 필요"
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-01"
+  "generated_at": "2026-12-18"
  },
  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
   "readme_hash": "aa0559d9bc71bfa9e6bfa66bd022e5e3460603e7",
@@ -5615,31 +5627,32 @@
   "generated_at": "2026-12-05"
  },
  "qybaihe/bla": {
-  "readme_hash": "5b1fb00a8207be6d1a60c149706eebc6db361708",
+  "readme_hash": "ba89c9ef3d979d84105aa66f5853944e3339c67d",
   "summary": {
-   "one_liner": "AI 역공학으로부터 소프트웨어를 보호하는 오픈 소스 도구",
+   "one_liner": "BLA는 소프트웨어를 AI 역공학으로부터 보호합니다.",
    "features": [
-    "포맷별 방어 기능으로 AI 역공학 에이전트를 차단합니다.",
-    "CLI를 통해 손쉽게 소프트웨어 강화를 지원합니다.",
-    "다양한 형식의 아티팩트를 지원하며 검사 및 검증 기능이 포함됩니다.",
-    "전문가가 권장하는 검증 절차를 통해 안전성을 높입니다."
+    "AI 역공학 에이전트를 차단하는 오픈 소스 방어 도구입니다.",
+    "단일 명령어로 프로젝트를 보호하고 검증할 수 있습니다.",
+    "JavaScript, Python, WASM 등 다양한 형식의 아티팩트를 지원합니다.",
+    "보호된 파일의 구조적 무결성을 체크하는 기능이 있습니다."
    ],
-   "audience": "소프트웨어 보안을 강화하고자 하는 개발자 및 기업에 유용합니다.",
+   "audience": "소프트웨어 보호가 필요한 개발자에게 유용합니다.",
    "install": [
     {
-     "label": "npm을 통한 설치",
+     "label": "npm 설치",
      "command": "npm i bla-agents"
     }
    ],
-   "example": "프로젝트 디렉토리에서 'npx -y bla-agents@3.10.12 harden .'을 실행하여 강화를 시작하세요.",
+   "example": "npx -y bla-agents@3.10.13 harden . --apply 명령으로 파일을 보호합니다.",
    "cautions": [
-    "소프트웨어 소유자만 사용可能하며, 제3자 소프트웨어에는 사용 금지.",
-    "Node.js 환경이 필요하며 버전은 ^22.23.4 또는 >=24.0.0 이어야 함."
+    "Node.js ^22.23.4 또는 >=24.0.0이 필요합니다.",
+    "법적 및 기술적 주의사항을 반드시 읽어야 합니다.",
+    "소유하거나 수정할 수 있는 소프트웨어에서만 사용해야 합니다."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-17"
+  "generated_at": "2026-12-18"
  },
  "jackwener/OpenCLI": {
   "readme_hash": "7f53d8ca5548f294b5967e5753ad35d9fd9ef437",
@@ -5698,34 +5711,6 @@
   "model": "gpt-4o-mini",
   "generated_at": "2026-12-11"
  },
- "repowise-dev/repowise": {
-  "readme_hash": "d7293795febaeb8d80cf963a54c96281e3325323",
-  "summary": {
-   "one_liner": "코드 에이전트를 위한 오픈 소스 인덱스",
-   "features": [
-    "99% 더 적은 파일을 열어 사용하므로 효율성 증가",
-    "53% 더 적은 입력 토큰 사용으로 비용 절감",
-    "실제 실행 측정치를 통한 정확한 오류 추적",
-    "산출물 및 코드 구조를 시각화하여 이해 증진"
-   ],
-   "audience": "코드 품질을 개선하고 에이전트의 작업 효율성을 높이고 싶은 개발자에게 유용합니다.",
-   "install": [
-    {
-     "label": "설치 명령",
-     "command": "uv tool install repowise"
-    }
-   ],
-   "example": "코드를 분석하고 변화의 영향을 평가할 수 있습니다.",
-   "cautions": [
-    "Python 3.11+ 및 Git 필요",
-    "Node 20+ 필요성으로 대시보드가 영향을 받을 수 있음",
-    "AGPL 3.0 라이선스 적용"
-   ]
-  },
-  "provider": "openai",
-  "model": "gpt-4o-mini",
-  "generated_at": "2026-12-11"
- },
  "VoltAgent/claude-code-skills": {
   "readme_hash": "cb215123e61a111a8a92578c7b9b5e8686a9a231",
   "summary": {
@@ -5747,33 +5732,30 @@
   "generated_at": "2026-12-15"
  },
  "doorlessai/stickman-video-director": {
-  "readme_hash": "03548daeb6a3319f76299f74f5406da78dc21a6d",
+  "readme_hash": "cd91a71b863f7aa9445eb8516437cfd6f9361eb3",
   "summary": {
-   "one_liner": "스티크맨 애니메이션을 자동으로 생성하는 도구입니다.",
+   "one_liner": "AI 스크립트를 스틱맨 애니메이션 비디오로 변환하는 도구.",
    "features": [
-    "스크립트를 기반으로 스티크맨 비디오를 제작합니다.",
-    "20개 이상의 다양한 스타일로 애니메이션을 제공합니다.",
-    "클라우드 코드 또는 코덱스와 함께 사용할 수 있습니다.",
-    "음성, 자막 및 음향 효과를 추가하여 비디오를 완성합니다.",
-    "비디오 생성 모델과 코드 생성을 연동합니다."
+    "스크립트, 음성, 자막, 음향을 한 번에 처리.",
+    "20개 스타일 지원, 매력적인 애니메이션 생성.",
+    "모델 엔진 및 코드 엔진 두 가지 생성 방식 제공."
    ],
-   "audience": "유튜브나 틱톡을 위한 자동 제작 비디오를 원하는 콘텐츠 제작자에게 유용합니다.",
+   "audience": "유튜브, 쇼츠 및 틱톡을 위한 애니메이션 콘텐츠 제작자에게 유용합니다.",
    "install": [
     {
-     "label": "설치 방법",
-     "command": "Help me install this skill:\nhttps://github.com/doorlessai/stickman-video-director\n\nAfter installation, read SKILL.md and tell me you’re ready."
+     "label": "설치 명령",
+     "command": "Help me install this skill:\nhttps://github.com/doorlessai/stickman-video-director"
     }
    ],
-   "example": "첫 번째 비디오를 제작하려면 스크립트를 제출하고 스타일을 선택하세요.",
+   "example": "스틱맨 비디오 제작을 위한 간단한 스크립트 전송 후 비디오 생성.",
    "cautions": [
-    "비디오 생성에 필요한 리소스나 API 접근 필요",
-    "로컬 도구 설정이 필요할 수 있음",
-    "MIT 라이선스 하에 제공됩니다"
+    "Codex 또는 Claude Code와 같은 AI 도구가 필요함.",
+    "비디오 모델 생성에 크레딧 소모."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-18"
  },
  "Oldcircle/geo-sleuth": {
   "readme_hash": "531e2990e52e367b1e9b58336f7cf611a3399566",
@@ -5805,40 +5787,41 @@
   "generated_at": "2026-12-14"
  },
  "KnowifyLab/Understand-Anything": {
-  "readme_hash": "88c30a754b63887811213f968d80ce356239b5e7",
+  "readme_hash": "6e555ee163042283fbe65eab035423f6a74719cc",
   "summary": {
-   "one_liner": "코드베이스를 탐색 가능하고 상호작용하는 지식 그래프로 변환",
+   "one_liner": "코드베이스를 상호작용하는 지식 그래프로 변환합니다.",
    "features": [
-    "코드베이스를 시각적으로 탐색할 수 있는 상호작용형 지식 그래프",
-    "비즈니스 프로세스에 대한 코드 매핑을 시각화하는 도메인 뷰 제공",
-    "위키 기반 지식을 그래프 형태로 분석하고 시각화",
-    "자동 생성되는 아키텍처 워크스루로 코드베이스를 체계적으로 학습",
-    "코드 변경에 대한 영향을 분석하여 수정 전 검토 가능"
+    "코드 구조를 탐색할 수 있는 인터랙티브 그래프 제공",
+    "비즈니스 프로세스에 맞춘 도메인 뷰 지원",
+    "지식 베이스 분석으로 연결된 아이디어의 그래프 생성",
+    "자동 생성되는 아키텍처 투어로 코드베이스 학습",
+    "변경 영향 분석을 통해 중요한 시스템 부분 확인"
    ],
-   "audience": "코드베이스 또는 지식 기반을 분석하고 이해하려는 개발자 및 팀에 유용함",
+   "audience": "복잡한 코드베이스를 탐색하고 이해하려는 개발자에게 유용합니다.",
    "install": [
     {
      "label": "Claude Code (Native)",
      "command": "/plugin marketplace add KnowifyLab/Understand-Anything\n/plugin install understand-anything"
     },
     {
-     "label": "Windows (PowerShell)",
-     "command": "iwr -useb https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/install.ps1 | iex"
-    },
-    {
      "label": "macOS / Linux",
      "command": "curl -fsSL https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/install.sh | bash"
+    },
+    {
+     "label": "Windows (PowerShell)",
+     "command": "iwr -useb https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/install.ps1 | iex"
     }
    ],
-   "example": "코드베이스를 분석하고, 지식 그래프를 생성하려면 `/understand` 명령을 실행하세요.",
+   "example": "이 플러그인을 사용하여 프로젝트 분석을 시작하려면 `/understand`를 실행하세요.",
    "cautions": [
-    "프로젝트의 초기 분석은 상당한 수의 토큰을 소모할 수 있음",
-    "그래프를 커밋할 때 특정 폴더를 제외해야 함"
+    "초기 분석의 경우 많은 토큰을 소모할 수 있으므로 주의가 필요합니다.",
+    "자동 업데이트 기능이 기본적으로 설정되어 있으며 비활성화하려면 UA_NO_UPDATE_CHECK=1 환경 변수를 설정해야 합니다.",
+    "다양한 플랫폼에서 설치 명령이 상이하므로 각 플랫폼에 맞는 명령어를 사용하세요."
    ]
   },
   "provider": "openai",
   "model": "gpt-4o-mini",
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-18"
  },
  "openfilm/openfilm": {
   "readme_hash": "8b6846372c8861fa9a1eb9cb8cf5671a6d7d2bca",
@@ -5866,5 +5849,34 @@
   "provider": "openai",
   "model": "gpt-4o-mini",
   "generated_at": "2026-12-15"
+ },
+ "dickwu/apple-design-skill": {
+  "readme_hash": "61e1f8fccf54c45bf74f335289d5961a812312da",
+  "summary": {
+   "one_liner": "애플의 디자인 지침에 기반한 UI/UX 디자인 리뷰어",
+   "features": [
+    "모바일과 데스크탑 UI 감사 및 개선",
+    "Flutter, Tauri, Electron, React Native 지원",
+    "애플의 디자인 원칙에 따른 접근",
+    "특별한 디자인 상황에 대한 모드 제공",
+    "두 개의 디스플레이에 적합한 레이아웃 지원"
+   ],
+   "audience": "애플 디자인 가이드라인을 따르는 개발자와 디자이너에게 유용함.",
+   "install": [
+    {
+     "label": "skills CLI를 통한 설치",
+     "command": "npx skills add dickwu/apple-design-skill"
+    }
+   ],
+   "example": "디자인 요청에 대해: '내 Flutter 앱의 홈 화면을 애플의 지침에 따라 리뷰해줘.'",
+   "cautions": [
+    "MIT 라이선스에 따라 사용 가능, 애플과의 제휴 없음",
+    "애플의 디자인 지침 텍스트는 해당 텍스트 소속",
+    "Node 18 이상 필요"
+   ]
+  },
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "generated_at": "2026-12-18"
  }
 }
