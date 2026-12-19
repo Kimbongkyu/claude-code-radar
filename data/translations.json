@@ -667,10 +667,6 @@
   "src": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
   "ko": "다양한 시각 테마에서 브라우저 편집 가능한 프레젠테이션을 생성하는 AI 에이전트 기술로, HTML, PDF 및 PPTX로 내보낼 수 있습니다."
  },
- "Agents365-ai/drawio-skill": {
-  "src": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
-  "ko": "자연어, 코드, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf 및 GraphQL 소스를 편집 가능하고 테스트된 draw.io 아키텍처 다이어그램으로 변환하는 에이전트 기술입니다: 점진적 동기화, 다중 보기 프로젝션, 드리프트 차이, CI 아키텍처 테스트, 화이트보드 비랄화 및 인터랙티브 HTML/PPTX/Mermaid"
- },
  "alchaincyf/zhangxuefeng-skill": {
   "src": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
   "ko": "张雪峰.skill — 장쉐펑의 인지 운영 체계입니다. 수능 지원/ 대학원/ 직업 계획의 실전 사고 프레임워크입니다. 女娲.skill에 의해 생성되었습니다."
@@ -736,8 +732,8 @@
   "ko": "일반적인 App Store와 Google Play의 거부를 피하십시오. 128개의 문서화된 거부 패턴과 수정, 개인정보 보호 매니페스트 및 데이터 안전 검사를 포함한 플레이북과 제출 전 점검을 여십시오. (EU AI 법안, DSA, COPPA, 연령 법) 117개의 마감일도 추적합니다. 그리고 AI 코딩 에이전트를 위한 기술도 있습니다."
  },
  "ersinkoc/phonebox": {
-  "src": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-  "ko": "구형 안드로이드 폰을 Windows, Linux 및 macOS용 맞춤형 데스크 패널 및 터치 제어 덱으로 변환하세요. 시스템 통계, AI 코딩, 미디어 및 자동화를 위한 124개의 위젯과 30개의 템플릿이 13개 언어로 제공됩니다. USB 또는 연결된 Wi-Fi로 사용 가능합니다. 클라우드가 필요 없습니다."
+  "src": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+  "ko": "오래된 Android 폰을 Windows, Linux 및 macOS용 데스크 패널과 터치 컨트롤 덱으로 변환하세요: 25개 언어로 제공되는 PC 상태, AI 코딩 쿼터 및 세션, 미디어, 스마트 홈 및 자동화를 위한 160개 이상의 위젯과 35개 템플릿을 포함합니다. USB 또는 Wi-Fi로 연결하며, 루팅, 계정, 클라우드가 필요하지 않습니다."
  },
  "garrytan/gstack": {
   "src": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
@@ -794,5 +790,9 @@
  "dickwu/apple-design-skill": {
   "src": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
   "ko": "Apple HIG를 기반으로 한 크로스 플랫폼 UI/UX 디자인 리뷰어. Flutter, Tauri, Electron, React Native와 함께 작업합니다. Claude Code, Cursor, Codex와 호환됩니다."
+ },
+ "repowise-dev/repowise": {
+  "src": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
+  "ko": "코딩 에이전트를 위한 오픈 소스 인덱스입니다. 파일 열기가 최대 99% 감소하며, 각 함수 뒤의 호출자, 테스트, 이력, 성능 및 생산 오류도 포함됩니다."
  }
 }
