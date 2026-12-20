@@ -180,8 +180,8 @@
   "ko": "어떤 아이디어, 계획 또는 코드베이스를 인터랙티브한 다이어그램이나 원페이지 답변으로 변환할 수 있는 도구입니다: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 안내가 포함되어 있습니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬입니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~11.8B의 무료 토큰을 매달 제공합니다. 516개의 제공자 중 78개가 무료로 이용 가능합니다. 304개의 무료 모델이 있습니다. OpenAI 호환 엔드포인트가 하나 있습니다. 스마트 라우팅, 할당량 인식 대체, 캐싱, 토큰 압축, 암호화된 키를 지원합니다. 무료 및 오픈 소스(MIT)입니다. Claude Code, Codex, Cursor, Cline"
+  "src": "~11.8B free tokens a month. 541 providers, 78 with free access. 308 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~매달 11.8B개의 무료 토큰. 541개의 제공업체, 그 중 78개는 무료 이용 가능. 308개의 무료 모델. 하나의 OpenAI 호환 엔드포인트. 스마트 라우팅, 할당량 인식 백업, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 함께 작동합니다."
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -568,8 +568,8 @@
   "ko": "오픈 소스 Claude Motion 및 CapCut 대안입니다. 참조 비디오를 편집 가능한 모션 그래픽으로 변환합니다. YouTube, Instagram Reels 및 TikTok에 MP4를 익스포트할 수 있습니다."
  },
  "backnotprop/plannotator": {
-  "src": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-  "ko": "에이전트와의 소통 및 관리를 위한 작업 공간입니다. 계획하고, 리뷰하며, 피드백을 즉시 에이전트에 전송할 수 있습니다."
+  "src": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.",
+  "ko": "에이전트들과 소통하고 정보를 유지하기 위한 작업 공간으로 형태 정리, 결정, 계획, 주석 작성, 검토, 의사 결정 수신함, 팀과 공유 및 에이전트에게 피드백을 한 번의 클릭으로 보낼 수 있습니다."
  },
  "0x4m4/hexstrike-ai": {
   "src": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
@@ -650,10 +650,6 @@
  "SnailSploit/Claude-Red": {
   "src": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
   "ko": "claude-red는 Claude 기술 시스템을 위해 설계된 공격 보안 기술의 선별된 라이브러리입니다. 각 기술은 특정 공격 표면에 대한 전문가 수준의 방법론을 클로드에 제공하는 구조화된 SKILL.md 파일입니다. SQLi부터 쉘코드, EDR 회피부터 익스플로잇 개발까지 다양합니다."
- },
- "tigerless-labs/autoharness": {
-  "src": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
-  "ko": "차세대 에이전트가 배포할 자기 학습 레이어를 구축하며, 실제 작업에서 기술을 배우는 과정입니다."
  },
  "AgriciDaniel/claude-ads": {
   "src": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
@@ -791,8 +787,12 @@
   "src": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
   "ko": "Apple HIG를 기반으로 한 크로스 플랫폼 UI/UX 디자인 리뷰어. Flutter, Tauri, Electron, React Native와 함께 작업합니다. Claude Code, Cursor, Codex와 호환됩니다."
  },
- "repowise-dev/repowise": {
-  "src": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
-  "ko": "코딩 에이전트를 위한 오픈 소스 인덱스입니다. 파일 열기가 최대 99% 감소하며, 각 함수 뒤의 호출자, 테스트, 이력, 성능 및 생산 오류도 포함됩니다."
+ "mvanhorn/last30days-skill": {
+  "src": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+  "ko": "가장 효과적인 소셜 검색 엔진입니다. AI 에이전트 스킬이 Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 어떤 주제든 조사합니다."
+ },
+ "arjun988/blender-skills": {
+  "src": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+  "ko": "Cursor, Claude Code, Kiro 및 Codex를 위한 94개의 전문 Blender 기술 -> 블록아웃에서 엔진 내보내기까지의 MCP 기반 생산 파이프라인."
  }
 }
