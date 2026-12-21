@@ -180,8 +180,8 @@
   "ko": "어떤 아이디어, 계획 또는 코드베이스를 인터랙티브한 다이어그램이나 원페이지 답변으로 변환할 수 있는 도구입니다: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 안내가 포함되어 있습니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬입니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.8B free tokens a month. 541 providers, 78 with free access. 308 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~매달 11.8B개의 무료 토큰. 541개의 제공업체, 그 중 78개는 무료 이용 가능. 308개의 무료 모델. 하나의 OpenAI 호환 엔드포인트. 스마트 라우팅, 할당량 인식 백업, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 함께 작동합니다."
+  "src": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~11.8B 무료 토큰을 매달 제공합니다. 540개의 공급자 중 78개는 무료로 이용 가능합니다. 311개의 무료 모델이 있습니다. OpenAI 호환 엔드포인트가 하나 있습니다. 스마트 라우팅, 할당량 인식 폴백, 캐싱, 토큰 압축, 암호화된 키를 지원합니다. 무료 및 오픈 소스(MIT)입니다. Claude Code, Codex, Cursor, Cline "
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -536,8 +536,8 @@
   "ko": "문서 웹사이트, GitHub 저장소 및 PDF를 자동 충돌 감지 기능으로 Claude AI 기술로 변환합니다."
  },
  "elementalsouls/Claude-BugHunter": {
-  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-  "ko": "버그 사냥과 외부 레드팀 작업을 위한 Claude Code 기술 번들입니다. 87개의 기술, 17개의 슬래시 명령, 24개의 핵심 취약점 클래스에서 선별된 681개의 보고서 패턴이 포함되어 있으며, 기업 아이덴티티와 인프라 공격 매트릭스도 포함됩니다."
+  "src": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "ko": "버그 헌팅 및 외부 레드 팀 작업을 위한 Claude Code 기술 묶음으로, 88가지 기술, 17개의 슬래시 명령어, 24개 핵심 취약점 클래스에 걸쳐 선별된 681개의 공개 보고서 패턴이 포함되어 있으며, 기업 정체성 및 인프라 공격 행렬도 포함되어 있습니다."
  },
  "OrchestratorInc/agent-orchestrator": {
   "src": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
