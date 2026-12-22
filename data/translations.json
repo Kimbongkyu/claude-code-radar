@@ -180,12 +180,12 @@
   "ko": "어떤 아이디어, 계획 또는 코드베이스를 인터랙티브한 다이어그램이나 원페이지 답변으로 변환할 수 있는 도구입니다: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 안내가 포함되어 있습니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬입니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~11.8B 무료 토큰을 매달 제공합니다. 540개의 공급자 중 78개는 무료로 이용 가능합니다. 311개의 무료 모델이 있습니다. OpenAI 호환 엔드포인트가 하나 있습니다. 스마트 라우팅, 할당량 인식 폴백, 캐싱, 토큰 압축, 암호화된 키를 지원합니다. 무료 및 오픈 소스(MIT)입니다. Claude Code, Codex, Cursor, Cline "
+  "src": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~매달 11.8B 개의 무료 토큰. 541개의 공급자, 그 중 78개는 무료로 이용 가능. 311개의 무료 모델. OpenAI 호환 엔드포인트 하나. 스마트 라우팅, 쿼터 인식 백업, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot와 함께 작동."
  },
  "heygen-com/hyperframes": {
-  "src": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-  "ko": "오픈 소스 AI 비디오 편집기로, 자신의 영상을 편집하거나 Claude Code, Codex 또는 무료 Studio 앱으로 어떤 비디오든 만들 수 있습니다. HTML을 작성하고 MP4로 렌더링합니다. 제공: HeyGen."
+  "src": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+  "ko": "오픈소스 AI 동영상 편집기인 Claude Code, Codex 또는 HyperFrames Studio 앱을 사용하여 영상을 편집하고, 어떤 동영상도 만들고 재제작하세요. HTML을 작성하고 MP4로 렌더링합니다. HeyGen에서 제공."
  },
  "rtk-ai/rtk": {
   "src": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
@@ -280,8 +280,8 @@
   "ko": "코딩 에이전트가 있는 런타임입니다."
  },
  "sickn33/agentic-awesome-skills": {
-  "src": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,823개 이상의 재사용 가능한 AI 에이전트 기술입니다. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인."
+  "src": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,899개 이상의 재사용 가능한 AI 에이전트 기술. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인."
  },
  "DeusData/codebase-memory-mcp": {
   "src": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
@@ -671,10 +671,6 @@
   "src": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
   "ko": "모바일 MCP: AI 에이전트가 iOS 및 Android 앱을 제어하게 합니다. 시뮬레이터, 에뮬레이터 및 실제 장치를 위한 MCP 서버입니다. Claude Code, Codex, Cursor 및 모든 MCP 클라이언트와 호환됩니다."
  },
- "zenstory-ai/oh-story-claudecode": {
-  "src": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-  "ko": "웹 소설 작성을 위한 에이전트 기술 패키지: 순위 검색, 글 분해, 개요 및 세부 사항, 장단편 연재, 복선 추적, AI 느낌 제거 및 표지 생성, Claude Code / Codex와 호환됩니다."
- },
  "javaht/claude-desktop-zh-cn": {
   "src": "Claude Desktop Chinese Patch (macOS & Windows & Linux)",
   "ko": "Claude Desktop 중국어 패치 (macOS & Windows & Linux)"
@@ -683,17 +679,13 @@
   "src": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
   "ko": "244개의 픽셀 아트 효과, 각기 작은 코드 조각입니다. 그리고 나만의 효과를 만들기 위한 Claude Code 기술도 있습니다."
  },
- "jnMetaCode/superpowers-zh": {
-  "src": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
-  "ko": "🦸 AI 프로그래밍 초능력 · 중국어 강화판 — superpowers(250k+ ⭐) 완전 번역 + 4개의 중국산 오리지널 기술로 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 등 26개의 AI 프로그래밍 도구가 실제로 작업을 수행할 수 있게 합"
- },
  "irinabuht12-oss/google-ads-meta-ads-mcp": {
   "src": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
   "ko": "Google Ads MCP 서버 + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console을 하나의 호스팅 원격 MCP로 제공하여 Claude, ChatGPT, Cursor & n8n을 연결합니다: OAuth 로그인, API 키 필요 없음, 승인 게이트가 있는 쓰기, 7일 "
  },
  "gosom/google-maps-scraper": {
-  "src": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
-  "ko": "비즈니스 목록을 위한 오픈 소스 Google Maps 스크래퍼입니다. 전화번호, 웹사이트, 평점 및 리뷰를 CSV 또는 JSONL로 내보냅니다. CLI, 웹 UI 또는 REST API로 로컬에서 실행하거나 내장된 MCP 서버를 통해 AI 에이전트를 연결할 수 있습니다."
+  "src": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
+  "ko": "비즈니스 목록을 위한 오픈소스 Google Maps 스크래퍼. 전화번호, 웹사이트, 평가, 이메일, 소셜 및 리뷰를 CSV 또는 JSONL로 내보내세요. CLI, 웹 UI 또는 REST API로 로컬에서 실행하거나 내장된 MCP 서버를 통해 AI 에이전트와 연결할 수 있습니다."
  },
  "ccch1mneyyy/dsh-TUI": {
   "src": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
@@ -771,10 +763,6 @@
   "src": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
   "ko": "AI Agent Skill (Claude Code, Codex 등): 모든 스크립트를 애니메이션 스틱맨 비디오로 변환하여 얼굴 없는 YouTube, Shorts 및 TikTok용으로 제작합니다. 20가지 이상의 스타일과 음성 해설, 자막 및 SFX가 포함됩니다. 무료 및 오픈 소스(MIT)."
  },
- "Oldcircle/geo-sleuth": {
-  "src": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
-  "ko": "사진이 촬영된 위치를 찾는 에이전트 스킬 — OpenStreetMap 기하학, 고도 스카이라인, 위성 이미지 및 거리뷰를 사용하여 작업을 보여줍니다. Claude Code, Codex, Cursor, Gemini CLI, OpenCode 및 GitHub Copilot과 함께 작동합니다."
- },
  "KnowifyLab/Understand-Anything": {
   "src": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
   "ko": "감동적인 그래프가 아니라 가르치는 그래프를 제공합니다. 어떤 코드든 탐색하고 검색하며 질문할 수 있는 인터랙티브 지식 그래프로 변환합니다. Claude Code, Codex, Cursor, Copilot, Gemini CLI 등과 함께 작업합니다."
@@ -794,5 +782,17 @@
  "arjun988/blender-skills": {
   "src": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
   "ko": "Cursor, Claude Code, Kiro 및 Codex를 위한 94개의 전문 Blender 기술 -> 블록아웃에서 엔진 내보내기까지의 MCP 기반 생산 파이프라인."
+ },
+ "EverMind-AI/EverOS": {
+  "src": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.",
+  "ko": "모든 AI 에이전트 — Claude Code, Codex, Cursor, OpenClaw 및 30개 이상의 에이전트를 위한 공유, 로컬 우선 Markdown 메모리."
+ },
+ "zenstory-ai/oh-story": {
+  "src": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+  "ko": "웹 소설 작성을 위한 에이전트 기술 패키지: 상위 목록 스캔, 문서 분석, 개요 및 세부 개요, 장단편 연재, 복선 추적, AI 느낌 제거 및 표지 생성, Claude Code / Codex 등과 호환."
+ },
+ "Leonxlnx/cinetic": {
+  "src": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "ko": "코드에서 시네마틱 런치 필름과 모션 디자인을 생성하며, 당신의 코딩 에이전트가 감독합니다."
  }
 }
