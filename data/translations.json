@@ -115,10 +115,6 @@
   "src": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
   "ko": "에이전틱 AI를 위한 3개 언어로 된 학습 로드맵입니다."
  },
- "Maciek-roboblog/Claude-Code-Usage-Monitor": {
-  "src": "Real-time Claude Code usage monitor with predictions and warnings",
-  "ko": "실시간 Claude Code 사용 모니터링 및 예측 기능 제공."
- },
  "affaan-m/ECC": {
   "src": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
   "ko": "에이전트는 성능 최적화 시스템을 활용합니다. Claude Code, Codex, Opencode, Cursor 등의 기술, 본능, 기억, 보안 및 연구 우선 개발을 제공합니다."
@@ -180,8 +176,8 @@
   "ko": "어떤 아이디어, 계획 또는 코드베이스를 인터랙티브한 다이어그램이나 원페이지 답변으로 변환할 수 있는 도구입니다: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 안내가 포함되어 있습니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬입니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~매달 11.8B 개의 무료 토큰. 541개의 공급자, 그 중 78개는 무료로 이용 가능. 311개의 무료 모델. OpenAI 호환 엔드포인트 하나. 스마트 라우팅, 쿼터 인식 백업, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot와 함께 작동."
+  "src": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~11.8B의 무료 토큰을 매달 제공합니다. 540개의 제공업체 중 78개는 무료로 이용 가능합니다. 311개의 무료 모델이 있습니다. OpenAI 호환 엔드포인트 하나. 스마트 라우팅, 할당량 인지 대체, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 함께 "
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
@@ -280,8 +276,8 @@
   "ko": "코딩 에이전트가 있는 런타임입니다."
  },
  "sickn33/agentic-awesome-skills": {
-  "src": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,899개 이상의 재사용 가능한 AI 에이전트 기술. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인."
+  "src": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,913개 이상의 재사용 가능한 AI 에이전트 기술. AAS Core는 지역 카탈로그 발견, 에이전트 소유 선택 및 계획 미리보기를 추가합니다. CLI, MCP 및 플러그인."
  },
  "DeusData/codebase-memory-mcp": {
   "src": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
@@ -784,8 +780,8 @@
   "ko": "Cursor, Claude Code, Kiro 및 Codex를 위한 94개의 전문 Blender 기술 -> 블록아웃에서 엔진 내보내기까지의 MCP 기반 생산 파이프라인."
  },
  "EverMind-AI/EverOS": {
-  "src": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.",
-  "ko": "모든 AI 에이전트 — Claude Code, Codex, Cursor, OpenClaw 및 30개 이상의 에이전트를 위한 공유, 로컬 우선 Markdown 메모리."
+  "src": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.",
+  "ko": "모든 AI 에이전트를 위한 공유, 로컬 우선 Markdown 메모리 — Claude Code, Codex, OpenClaw, Hermes 및 DeepSeek Harness."
  },
  "zenstory-ai/oh-story": {
   "src": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
@@ -794,5 +790,9 @@
  "Leonxlnx/cinetic": {
   "src": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "ko": "코드에서 시네마틱 런치 필름과 모션 디자인을 생성하며, 당신의 코딩 에이전트가 감독합니다."
+ },
+ "DeadInternetStudios/100x-engineer-skill": {
+  "src": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+  "ko": "100x는 이전 Cursor 엔지니어가 만든 기술로, 프롬프트를 공식 검증된 프로덕션 준비 코드로 변환합니다."
  }
 }
