@@ -176,8 +176,8 @@
   "ko": "어떤 아이디어, 계획 또는 코드베이스를 인터랙티브한 다이어그램이나 원페이지 답변으로 변환할 수 있는 도구입니다: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 안내가 포함되어 있습니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬입니다."
  },
  "cheaper-inference/OmniRoute": {
-  "src": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "ko": "~11.8B의 무료 토큰을 매달 제공합니다. 540개의 제공업체 중 78개는 무료로 이용 가능합니다. 311개의 무료 모델이 있습니다. OpenAI 호환 엔드포인트 하나. 스마트 라우팅, 할당량 인지 대체, 캐싱, 토큰 압축, 암호화된 키. 무료 및 오픈 소스(MIT). Claude Code, Codex, Cursor, Cline 및 Copilot과 함께 "
+  "src": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "ko": "~11.8B 무료 토큰을 매달 사용할 수 있습니다. 541개의 제공자 중 78개는 무료로 이용 가능합니다. 311개의 무료 모델이 제공됩니다. 하나의 OpenAI 호환 엔드포인트로 스마트 라우팅, 쿼터 인식 폴백, 캐싱, 토큰 압축, 암호화된 키를 지원합니다. 무료 오픈 소스(MIT)입니다. Claude Code, Codex, Cursor, Cline 및 "
  },
  "heygen-com/hyperframes": {
   "src": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
@@ -276,8 +276,8 @@
   "ko": "코딩 에이전트가 있는 런타임입니다."
  },
  "sickn33/agentic-awesome-skills": {
-  "src": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,913개 이상의 재사용 가능한 AI 에이전트 기술. AAS Core는 지역 카탈로그 발견, 에이전트 소유 선택 및 계획 미리보기를 추가합니다. CLI, MCP 및 플러그인."
+  "src": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,925개 이상의 재사용 가능한 AI 에이전트 기술이 있습니다. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리보기를 추가합니다. CLI, MCP 및 플러그인이 포함되어 있습니다."
  },
  "DeusData/codebase-memory-mcp": {
   "src": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
@@ -624,8 +624,8 @@
   "ko": "AI 코딩 에이전트를 활용한 루프 엔지니어링을 위한 실용적인 패턴, 스타터 및 CLI 도구입니다. 에이전트를 유도하고 조율하는 시스템을 설계하세요 (Addy Osmani와 Boris Cherny의 영감을 받음). loop-audit, loop-init, loop-cost가 포함되어 있습니다."
  },
  "open-gsd/gsd-core": {
-  "src": "Git. Ship. Done - Core",
-  "ko": "Git. 배포. 완료 - 핵심"
+  "src": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+  "ko": "계획에서 검증된 배포까지 AI 코딩 에이전트를 이끄는 사양 기반 워크플로우입니다. Claude Code 및 기타 런타임에서 사용 가능합니다."
  },
  "JuneYaooo/rea-video": {
   "src": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
@@ -678,10 +678,6 @@
  "irinabuht12-oss/google-ads-meta-ads-mcp": {
   "src": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
   "ko": "Google Ads MCP 서버 + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console을 하나의 호스팅 원격 MCP로 제공하여 Claude, ChatGPT, Cursor & n8n을 연결합니다: OAuth 로그인, API 키 필요 없음, 승인 게이트가 있는 쓰기, 7일 "
- },
- "gosom/google-maps-scraper": {
-  "src": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
-  "ko": "비즈니스 목록을 위한 오픈소스 Google Maps 스크래퍼. 전화번호, 웹사이트, 평가, 이메일, 소셜 및 리뷰를 CSV 또는 JSONL로 내보내세요. CLI, 웹 UI 또는 REST API로 로컬에서 실행하거나 내장된 MCP 서버를 통해 AI 에이전트와 연결할 수 있습니다."
  },
  "ccch1mneyyy/dsh-TUI": {
   "src": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
@@ -794,5 +790,9 @@
  "DeadInternetStudios/100x-engineer-skill": {
   "src": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
   "ko": "100x는 이전 Cursor 엔지니어가 만든 기술로, 프롬프트를 공식 검증된 프로덕션 준비 코드로 변환합니다."
+ },
+ "PopostAI/popost": {
+  "src": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+  "ko": "AI 에이전트를 사용하여 바이럴 비디오 및 이미지 게시물을 리메이크하세요. TikTok, Instagram, YouTube 등 10개 이상의 플랫폼에서 링크를 편집 가능한 프로젝트로 변환합니다. 200개 이상의 템플릿과 Codex 및 Claude Code를 포함한 20개 이상의 에이전트 지원이 제공됩니다. 로컬에서 무료로 실행할 수 있습니다."
  }
 }
