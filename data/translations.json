@@ -87,10 +87,6 @@
   "src": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
   "ko": "도메인별 에이전트 팀을 설계하고 전문화된 에이전트를 정의하는 메타 기술입니다."
  },
- "tryatlas/atlas": {
-  "src": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
-  "ko": "에이전트를 위한 소스 제어. 여러 코딩 에이전트를 사용하고 그 변화를 추적합니다."
- },
  "homarr-labs/dashboard-icons": {
   "src": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
   "ko": "3,400개 이상의 대시보드 및 AI 에이전트를 위한 아이콘과 로고를 제공합니다."
@@ -106,10 +102,6 @@
  "mvschwarz/openrig": {
   "src": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
   "ko": "Claude Code, Codex 및 Pi로 자신의 에이전트 네트워크를 구축하세요."
- },
- "smtg-ai/claude-squad": {
-  "src": "Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.",
-  "ko": "여러 AI 터미널 에이전트를 관리하세요."
  },
  "WenyuChiou/awesome-agentic-ai-zh": {
   "src": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
@@ -276,8 +268,8 @@
   "ko": "코딩 에이전트가 있는 런타임입니다."
  },
  "sickn33/agentic-awesome-skills": {
-  "src": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,925개 이상의 재사용 가능한 AI 에이전트 기술이 있습니다. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리보기를 추가합니다. CLI, MCP 및 플러그인이 포함되어 있습니다."
+  "src": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,946개 이상의 재사용 가능한 AI 에이전트 기술입니다. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리보기 기능을 추가합니다. CLI, MCP 및 플러그인."
  },
  "DeusData/codebase-memory-mcp": {
   "src": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
@@ -300,8 +292,8 @@
   "ko": "Claude Code에 대한 시각적이고 예제 중심의 가이드입니다 — 기본 개념부터 고급 에이전트까지 설명하며, 즉각적인 가치를 주는 복사 및 붙여넣기 템플릿이 포함되어 있습니다."
  },
  "wshobson/agents": {
-  "src": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-  "ko": "Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot 및 Pi에 대한 플러그인, 에이전트, 기술 및 명령어로, Markdown에 한 번 작성되고 각 도구에 맞게 생성기와 함께 변환됩니다."
+  "src": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+  "ko": "Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot 및 Pi를 위한 플러그인, 에이전트, 기술 및 명령의 마켓플레이스입니다. Markdown으로 한 번 작성하고 생성기를 통해 각 도구에 맞게 조정하며 검증 및 평가를 포함합니다."
  },
  "chatboxai/chatbox": {
   "src": "Powerful AI Client",
@@ -708,8 +700,8 @@
   "ko": "AutoClip｜오픈 소스 OpusClip 대안으로, 로컬 중심 AI 클리핑 및 MCP 서버를 제공하며, 구독이 필요 없습니다. 하나의 링크로 버튼 클릭 한 번으로 영상을 생성할 수 있는 오픈 소스 AI 비디오 편집 데스크탑 도구입니다."
  },
  "mjmirza/app-store-compliance": {
-  "src": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-  "ko": "일반적인 App Store와 Google Play의 거부를 피하십시오. 128개의 문서화된 거부 패턴과 수정, 개인정보 보호 매니페스트 및 데이터 안전 검사를 포함한 플레이북과 제출 전 점검을 여십시오. (EU AI 법안, DSA, COPPA, 연령 법) 117개의 마감일도 추적합니다. 그리고 AI 코딩 에이전트를 위한 기술도 있습니다."
+  "src": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "ko": "일반적인 App Store 및 Google Play 거부를 피할 수 있습니다. 128개의 문서화된 거부 패턴 및 수정 사항, 개인정보 보호 매니페스트 및 데이터 안전성 검사를 포함한 개방형 플레이북과 사전 제출 가이드, 122개의 추적 마감일(유럽 AI 법안, DSA, COPPA, 연령 법률) 및 AI 코딩 에이전트를 위한 기술이 있습니다."
  },
  "ersinkoc/phonebox": {
   "src": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
@@ -794,5 +786,13 @@
  "PopostAI/popost": {
   "src": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
   "ko": "AI 에이전트를 사용하여 바이럴 비디오 및 이미지 게시물을 리메이크하세요. TikTok, Instagram, YouTube 등 10개 이상의 플랫폼에서 링크를 편집 가능한 프로젝트로 변환합니다. 200개 이상의 템플릿과 Codex 및 Claude Code를 포함한 20개 이상의 에이전트 지원이 제공됩니다. 로컬에서 무료로 실행할 수 있습니다."
+ },
+ "tradermonty/claude-trading-skills": {
+  "src": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+  "ko": "주식 투자자와 트레이더를 위한 Claude Code 기술 - 시장 분석, 기술 차트 작성, 경제 달력, 스크리너, 거래 전략 개발을 제공합니다."
+ },
+ "backnotprop/pstack": {
+  "src": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+  "ko": "pstack을 claude, codex, pi, antigravity와 함께 사용하세요 - 철저한 AI 지원 엔지니어링을 위한 기술과 원칙입니다."
  }
 }
